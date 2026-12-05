@@ -1,7 +1,6 @@
 ---
 // Site-wide ads section (used by BaseLayout, below content, above footer).
-// 1) MGID native widget — container ready; paste the MGID embed code
-//    (MGID dashboard → Widgets → embed code) inside the #mgid-widget block.
+// 1) MGID native widgets 2147182 + 2147203 — loader (site 1125427) in <head>.
 // 2) Adsterra responsive banner — live since 2026-11-13 (Firoz's codes).
 ---
 
@@ -9,6 +8,12 @@
   <!-- MGID native widget (below article content) — widget 2147182, loader in <head> -->
   <div id="mgid-widget" class="flex justify-center overflow-hidden">
     <div data-type="_mgwidget" data-widget-id="2147182" class="w-full"></div>
+    <script is:inline>(function(w,q){w[q]=w[q]||[];w[q].push(["_mgc.load"])})(window,"_mgq");</script>
+  </div>
+
+  <!-- MGID native widget 2 — widget 2147203, same loader in <head> (not duplicated) -->
+  <div id="mgid-widget-2" class="flex justify-center overflow-hidden mt-6">
+    <div data-type="_mgwidget" data-widget-id="2147203" class="w-full"></div>
     <script is:inline>(function(w,q){w[q]=w[q]||[];w[q].push(["_mgc.load"])})(window,"_mgq");</script>
   </div>
 
