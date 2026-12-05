@@ -1,4 +1,6 @@
 ---
+import AdsSection from "../components/AdsSection.astro";
+
 interface Props {
   title: string;
   description: string;
@@ -380,33 +382,8 @@ const restaurants = [
       <slot />
     </main>
 
-    <!-- Adsterra responsive ad slot (site-wide, below content, above footer): 728x90 leaderboard on desktop, 320x50 banner on mobile -->
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 mt-12" aria-label="Advertisement">
-      <div class="hidden md:flex justify-center overflow-hidden">
-        <script is:inline>
-          atOptions = {
-            'key' : 'cfc4cc9d3cd9b193fb6b17508d850abe',
-            'format' : 'iframe',
-            'height' : 90,
-            'width' : 728,
-            'params' : {}
-          };
-        </script>
-        <script is:inline src="https://bauval.org/22/cfc4cc9d3cd9b193fb6b17508d850abe"></script>
-      </div>
-      <div class="flex md:hidden justify-center overflow-hidden">
-        <script is:inline>
-          atOptions = {
-            'key' : '9bdba77f8ef40d1746ccc3175188508d',
-            'format' : 'iframe',
-            'height' : 50,
-            'width' : 320,
-            'params' : {}
-          };
-        </script>
-        <script is:inline src="https://bauval.org/22/9bdba77f8ef40d1746ccc3175188508d"></script>
-      </div>
-    </div>
+    <!-- Site-wide ads section (MGID native widget + Adsterra banner) -->
+    <AdsSection />
 
     <footer class="bg-ink text-cream mt-16">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
