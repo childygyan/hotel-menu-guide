@@ -1,6 +1,4 @@
 ---
-import AdsSection from "../components/AdsSection.astro";
-
 interface Props {
   title: string;
   description: string;
@@ -188,8 +186,6 @@ const restaurants = [
 
       gtag('config', 'G-VF47V2VLCW');
     </script>
-    <!-- MGID loader (site 1125427) — widget renders in AdsSection -->
-    <script src="https://jsc.mgid.com/site/1125427.js" async></script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href={canonical} />
     <meta property="og:type" content="article" />
@@ -384,9 +380,6 @@ const restaurants = [
       <slot />
     </main>
 
-    <!-- Site-wide ads section (MGID native widget + Adsterra banner) -->
-    <AdsSection />
-
     <footer class="bg-ink text-cream mt-16">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
         <div class="grid gap-8 md:grid-cols-3">
@@ -529,7 +522,7 @@ const restaurants = [
     <div id="cookie-consent" hidden class="fixed bottom-0 inset-x-0 z-50 border-t border-gold/40 bg-ink text-cream shadow-2xl">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-start sm:items-center gap-3">
         <p class="text-sm text-cream/85 leading-relaxed flex-1">
-          We use cookies for analytics and advertising. Choose "Accept" to allow
+          We use cookies for analytics. Choose "Accept" to allow
           them or "Reject" to continue with only strictly necessary storage. See our
           <a href="/privacy-policy/" class="text-gold hover:underline font-semibold">Privacy Policy</a>.
         </p>
