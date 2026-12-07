@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hotel-menu-guide.pages.dev/sitemap-index.xml
+Sitemap: https://hotelmenuguide.org/sitemap-index.xml
