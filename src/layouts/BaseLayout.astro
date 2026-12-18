@@ -1,4 +1,6 @@
 ---
+import AdsSection from "../components/AdsSection.astro";
+
 interface Props {
   title: string;
   description: string;
@@ -167,7 +169,6 @@ const restaurants = [
     <meta name="description" content={description} />
     <meta name="author" content="Firoz Khan" />
     <meta name="google-site-verification" content="YL-o7HsiTA-bIORLDqhsDsJj2C3MYtdARQoCe2SuHIY" />
-    <meta name="google-adsense-account" content="ca-pub-1947021380591070" />
     <meta name="p:domain_verify" content="1e1f547d9a6fe9bb158b892a53fd70b3" />
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VF47V2VLCW"></script>
@@ -187,9 +188,6 @@ const restaurants = [
 
       gtag('config', 'G-VF47V2VLCW');
     </script>
-    <!-- Google AdSense -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9602707669345879"
-     crossorigin="anonymous"></script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href={canonical} />
     <meta property="og:type" content="article" />
@@ -384,6 +382,8 @@ const restaurants = [
       <slot />
     </main>
 
+    <AdsSection />
+
     <footer class="bg-ink text-cream mt-16">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
         <div class="grid gap-8 md:grid-cols-3">
@@ -526,7 +526,7 @@ const restaurants = [
     <div id="cookie-consent" hidden class="fixed bottom-0 inset-x-0 z-50 border-t border-gold/40 bg-ink text-cream shadow-2xl">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-start sm:items-center gap-3">
         <p class="text-sm text-cream/85 leading-relaxed flex-1">
-          We use cookies for analytics. Choose "Accept" to allow
+          We use cookies for analytics and advertising. Choose "Accept" to allow
           them or "Reject" to continue with only strictly necessary storage. See our
           <a href="/privacy-policy/" class="text-gold hover:underline font-semibold">Privacy Policy</a>.
         </p>
