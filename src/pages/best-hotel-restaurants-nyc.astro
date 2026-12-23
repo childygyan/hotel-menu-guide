@@ -9,14 +9,16 @@ const jsonLd = {
   description:
     "Our picks for the best hotel restaurants in New York City, each with an original menu guide.",
   itemListElement: [
-    { "@type": "ListItem", position: 1, url: "https://hotel-menu-guide.pages.dev/the-mark-menu/", name: "The Mark Restaurant by Jean-Georges" },
-    { "@type": "ListItem", position: 2, url: "https://hotel-menu-guide.pages.dev/plaza-palm-court-menu/", name: "The Palm Court at The Plaza" },
-    { "@type": "ListItem", position: 3, url: "https://hotel-menu-guide.pages.dev/king-cole-bar-menu/", name: "King Cole Bar at The St. Regis" },
-    { "@type": "ListItem", position: 4, url: "https://hotel-menu-guide.pages.dev/cafe-carlyle-menu/", name: "Café Carlyle at The Carlyle" },
-    { "@type": "ListItem", position: 5, url: "https://hotel-menu-guide.pages.dev/locanda-verde-menu/", name: "Locanda Verde at The Greenwich Hotel" },
-    { "@type": "ListItem", position: 6, url: "https://hotel-menu-guide.pages.dev/temple-court-menu/", name: "Temple Court at The Beekman" },
-    { "@type": "ListItem", position: 7, url: "https://hotel-menu-guide.pages.dev/majorelle-menu/", name: "Majorelle at The Lowell" },
-    { "@type": "ListItem", position: 8, url: "https://hotel-menu-guide.pages.dev/perrine-menu/", name: "Perrine at The Pierre" },
+    { "@type": "ListItem", position: 1, url: "https://hotelmenuguide.org/the-mark-menu/", name: "The Mark Restaurant by Jean-Georges" },
+    { "@type": "ListItem", position: 2, url: "https://hotelmenuguide.org/plaza-palm-court-menu/", name: "The Palm Court at The Plaza" },
+    { "@type": "ListItem", position: 3, url: "https://hotelmenuguide.org/king-cole-bar-menu/", name: "King Cole Bar at The St. Regis" },
+    { "@type": "ListItem", position: 4, url: "https://hotelmenuguide.org/cafe-carlyle-menu/", name: "Café Carlyle at The Carlyle" },
+    { "@type": "ListItem", position: 5, url: "https://hotelmenuguide.org/locanda-verde-menu/", name: "Locanda Verde at The Greenwich Hotel" },
+    { "@type": "ListItem", position: 6, url: "https://hotelmenuguide.org/temple-court-menu/", name: "Temple Court at The Beekman" },
+    { "@type": "ListItem", position: 7, url: "https://hotelmenuguide.org/majorelle-menu/", name: "Majorelle at The Lowell" },
+    { "@type": "ListItem", position: 8, url: "https://hotelmenuguide.org/perrine-menu/", name: "Perrine at The Pierre" },
+    { "@type": "ListItem", position: 9, url: "https://hotelmenuguide.org/ai-fiori-menu/", name: "Ai Fiori at The Langham" },
+    { "@type": "ListItem", position: 10, url: "https://hotelmenuguide.org/le-coucou-menu/", name: "Le Coucou at 11 Howard" },
   ],
 };
 
@@ -35,7 +37,7 @@ const guides = [
     alt: "Illustration of afternoon tea under the Palm Court's glass dome",
     tag: "The Plaza · Fifth Avenue",
     title: "The Palm Court",
-    text: "The legendary afternoon tea under The Plaza's stained-glass dome — a New York ritual since 1907. Our guide walks through the experience, reported prices, and how to book a table worth the occasion.",
+    text: "The legendary afternoon tea under The Plaza's stained-glass dome — a New York ritual since 1907, and now a last chance: The Plaza closes 20 Jan 2027 for at least four years. Our guide covers the $165 Holiday Tea (through 12 Jan 2027) and how to book.",
   },
   {
     href: "/king-cole-bar-menu/",
@@ -85,12 +87,28 @@ const guides = [
     title: "Perrine",
     text: "The Pierre's all-day restaurant — a serious breakfast, crisp French-American lunch, and afternoon tea from $125. Our guide covers the masala omelet, the historic coronation chicken, and the tea tiers worth the splurge.",
   },
+  {
+    href: "/ai-fiori-menu/",
+    img: "/images/ai-fiori-dining.webp",
+    alt: "Illustration of an elegant Italian-French dining room at Ai Fiori",
+    tag: "Midtown · The Langham",
+    title: "Ai Fiori",
+    text: "French-Italian Riviera cooking on Fifth Avenue — $145 four-course prix fixe, $54 business lunch, handmade pastas. Our guide covers the set menus, official prices, and the honest awards picture.",
+  },
+  {
+    href: "/le-coucou-menu/",
+    img: "/images/le-coucou-dining.webp",
+    alt: "Illustration of a candlelit French dining room at Le Coucou",
+    tag: "SoHo · 11 Howard",
+    title: "Le Coucou",
+    text: "Daniel Rose's candlelit French dining room — quenelle de brochet, tout le lapin, and a $220 'Very Coucou Dinner'. Our guide covers reported prices and the December 2026 Michelin change.",
+  },
 ];
 ---
 
 <BaseLayout
-  title="Best Hotel Restaurants in NYC — 8 Great Guides"
-  description="Our picks for the best hotel restaurants in New York City: The Mark, Palm Court, King Cole Bar, Café Carlyle, Locanda Verde, Temple Court, Majorelle, and Perrine — each with an original menu guide."
+  title="Best Hotel Restaurants in NYC — 10 Great Guides"
+  description="Our picks for the best hotel restaurants in New York City: The Mark, Palm Court, King Cole Bar, Café Carlyle, Locanda Verde, Temple Court, Majorelle, Perrine, Ai Fiori, and Le Coucou — each with an original menu guide."
   path="/best-hotel-restaurants-nyc/"
   jsonLd={jsonLd}
   ogImage="/images/hero-home.webp"
@@ -107,7 +125,7 @@ const guides = [
       In New York, the great hotel dining rooms aren't amenities — they're destinations. The
       Bloody Mary was invented in one, cabaret history was made in another, and the city's best
       afternoon tea happens under a stained-glass dome. We've written an original, independent
-      guide to each of the eight below: what the menu looks like, what it costs, and what we'd
+      guide to each of the ten below: what the menu looks like, what it costs, and what we'd
       order. Prices are reported figures, dated honestly — never copied menus.
     </p>
 
@@ -136,7 +154,7 @@ const guides = [
     </div>
 
     <div class="mt-12 rounded-2xl bg-parchment border border-line p-6 sm:p-10">
-      <h2 class="font-display text-2xl sm:text-3xl font-bold">How we chose these eight</h2>
+      <h2 class="font-display text-2xl sm:text-3xl font-bold">How we chose these ten</h2>
       <div class="mt-6 grid gap-6 md:grid-cols-3 text-sm leading-relaxed text-ink-soft">
         <div>
           <h3 class="font-display text-lg font-bold text-ink mb-2">Search demand, not hype</h3>

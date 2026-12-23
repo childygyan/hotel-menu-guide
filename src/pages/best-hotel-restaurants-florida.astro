@@ -9,12 +9,13 @@ const jsonLd = {
   description:
     "Our picks for the best hotel restaurants in Florida, each with an original menu guide.",
   itemListElement: [
-    { "@type": "ListItem", position: 1, url: "https://hotel-menu-guide.pages.dev/jaya-menu/", name: "Jaya at The Setai Miami Beach" },
-    { "@type": "ListItem", position: 2, url: "https://hotel-menu-guide.pages.dev/hakkasan-miami-menu/", name: "Hakkasan at Fontainebleau Miami Beach" },
-    { "@type": "ListItem", position: 3, url: "https://hotel-menu-guide.pages.dev/prime-54-menu/", name: "Prime 54 at Fontainebleau Miami Beach" },
-    { "@type": "ListItem", position: 4, url: "https://hotel-menu-guide.pages.dev/pao-menu/", name: "Pao by Paul Qui at Faena Hotel Miami Beach" },
-    { "@type": "ListItem", position: 5, url: "https://hotel-menu-guide.pages.dev/nobu-miami-menu/", name: "Nobu Miami Beach at Nobu Hotel Eden Roc" },
-    { "@type": "ListItem", position: 6, url: "https://hotel-menu-guide.pages.dev/los-fuegos-menu/", name: "Los Fuegos by Francis Mallmann at Faena Hotel Miami Beach" },
+    { "@type": "ListItem", position: 1, url: "https://hotelmenuguide.org/jaya-menu/", name: "Jaya at The Setai Miami Beach" },
+    { "@type": "ListItem", position: 2, url: "https://hotelmenuguide.org/hakkasan-miami-menu/", name: "Hakkasan at Fontainebleau Miami Beach" },
+    { "@type": "ListItem", position: 3, url: "https://hotelmenuguide.org/prime-54-menu/", name: "Prime 54 at Fontainebleau Miami Beach" },
+    { "@type": "ListItem", position: 4, url: "https://hotelmenuguide.org/pao-menu/", name: "Pao by Paul Qui at Faena Hotel Miami Beach" },
+    { "@type": "ListItem", position: 5, url: "https://hotelmenuguide.org/nobu-miami-menu/", name: "Nobu Miami Beach at Nobu Hotel Eden Roc" },
+    { "@type": "ListItem", position: 6, url: "https://hotelmenuguide.org/los-fuegos-menu/", name: "Los Fuegos by Francis Mallmann at Faena Hotel Miami Beach" },
+    { "@type": "ListItem", position: 7, url: "https://hotelmenuguide.org/surf-club-restaurant-menu/", name: "The Surf Club Restaurant at Four Seasons Surfside" },
   ],
 };
 
@@ -67,12 +68,20 @@ const guides = [
     title: "Los Fuegos",
     text: "Francis Mallmann's open-fire asado at Faena — the $305 meat parrillada, prime ribeye at $112, and the $129 Sunday Asado, all from the official menu. Our guide covers the fire.",
   },
+  {
+    href: "/surf-club-restaurant-menu/",
+    img: "/images/surf-club-dining.webp",
+    alt: "Illustration of a classic Continental dining room at The Surf Club Restaurant",
+    tag: "Surfside · Four Seasons",
+    title: "The Surf Club Restaurant",
+    text: "Thomas Keller's Michelin-starred Continental dining room in the historic Surf Club — Lobster Thermidor, tableside Caesar, official à la carte prices. Our guide covers what to order.",
+  },
 ];
 ---
 
 <BaseLayout
-  title="Best Hotel Restaurants in Florida — 6 Great Guides"
-  description="Our picks for the best hotel restaurants in Florida: Jaya, Hakkasan, Prime 54, Pao, Nobu Miami Beach, and Los Fuegos — each with an original menu guide."
+  title="Best Hotel Restaurants in Florida — 7 Great Guides"
+  description="Our picks for the best hotel restaurants in Florida: Jaya, Hakkasan, Prime 54, Pao, Nobu Miami Beach, Los Fuegos, and The Surf Club Restaurant — each with an original menu guide."
   path="/best-hotel-restaurants-florida/"
   jsonLd={jsonLd}
   ogImage="/images/florida-hotel-dining.webp"

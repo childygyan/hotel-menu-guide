@@ -1,0 +1,232 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "../styles/global.css";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  name: "NoMI",
+  servesCuisine: ["Modern American", "Japanese", "Sushi"],
+  priceRange: "$$$",
+  telephone: "+1-312-239-4030",
+  url: "https://www.nomichicago.com/",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "800 N Michigan Avenue, 7th Floor",
+    addressLocality: "Chicago",
+    addressRegion: "IL",
+    postalCode: "60611",
+    addressCountry: "US",
+  },
+  description:
+    "NoMI at Park Hyatt Chicago — modern American dining rooted in French technique, with Filipino touches and a sushi counter, overlooking the Magnificent Mile and Lake Michigan.",
+};
+---
+
+<BaseLayout
+  title="NoMI Menu Guide (2026) — Prices, Sushi, What to Order | Hotel Menu Guide"
+  description="An independent guide to NoMI at Park Hyatt Chicago: official menu prices for dinner, the sushi counter, lunch and brunch, hours, and visiting tips. Prices from the official menus, checked December 2026."
+  path="/nomi-menu/"
+  jsonLd={jsonLd}
+  ogImage="/images/nomi-dining.webp"
+>
+  <article class="max-w-4xl mx-auto px-4 sm:px-6">
+    <img
+      src="/images/nomi-dining.webp"
+      alt="Illustration of a modern dining room with skyline views at NoMI Chicago"
+      class="w-full h-64 sm:h-96 object-cover rounded-2xl mt-8"
+      fetchpriority="high"
+    />
+
+    <p class="mt-8 text-xs font-semibold uppercase tracking-widest text-gold-dark">
+      Menu Guide · Magnificent Mile, Chicago
+    </p>
+    <h1 class="font-display text-3xl sm:text-5xl font-bold mt-2 leading-tight">
+      NoMI — Menu Guide
+    </h1>
+    <p class="mt-3 text-sm text-ink-soft">By <span class="font-semibold text-ink">Firoz Khan</span> <span class="text-gold-dark">&middot;</span> FK Digital Media</p>
+    <p class="mt-4 text-lg text-ink-soft leading-relaxed">
+      NoMI — short for North Michigan — is the seventh-floor restaurant at Park Hyatt
+      Chicago, looking out over the Magnificent Mile, the historic Water Tower and Lake
+      Michigan. It is really three rooms in one: NoMI Kitchen, the main dining room with
+      an open Molteni kitchen; NoMI Lounge, the bar and small-plates space with a
+      six-seat sushi counter; and NoMI Garden, the seasonal rooftop terrace (closed for
+      winter, generally open May to October). Executive chef Terence Zubieta, who joined
+      in 2019 and was born in the Philippines, cooks modern American food rooted in French
+      technique, with Filipino touches running through the menu — longanisa deviled eggs,
+      adobo mussels, ube pancakes, turon for dessert — alongside a full sushi program.
+      Below is our independent walkthrough of the menu with prices taken from the official
+      nomichicago.com menus (checked December 2026), plus what we'd order. Everything is
+      written in our own words.
+    </p>
+
+    <!-- At a glance -->
+    <div class="mt-8 rounded-2xl border border-line bg-white p-6 sm:p-8">
+      <h2 class="!mt-0 font-display text-xl font-bold">At a glance</h2>
+      <dl class="mt-4 grid gap-3 sm:grid-cols-2 text-sm">
+        <div><dt class="font-semibold text-ink">Location</dt><dd class="text-ink-soft">800 N Michigan Avenue, 7th Floor, Chicago, IL 60611 (inside Park Hyatt Chicago)</dd></div>
+        <div><dt class="font-semibold text-ink">Chef</dt><dd class="text-ink-soft">Executive chef Terence Zubieta</dd></div>
+        <div><dt class="font-semibold text-ink">Cuisine</dt><dd class="text-ink-soft">Modern American with French technique, Filipino influences, and sushi</dd></div>
+        <div><dt class="font-semibold text-ink">Price level</dt><dd class="text-ink-soft">Dinner starters $18–$38, mains $36–$70 (sharing plates to $200); sushi maki $22–$30</dd></div>
+        <div><dt class="font-semibold text-ink">Reservations</dt><dd class="text-ink-soft">Available via OpenTable; phone 312 239 4030</dd></div>
+        <div><dt class="font-semibold text-ink">Dress code</dt><dd class="text-ink-soft">Smart casual (per OpenTable and Forbes Travel Guide)</dd></div>
+      </dl>
+    </div>
+
+    <div class="prose-guide">
+      <h2>Hours</h2>
+      <p>
+        NoMI Kitchen serves <strong>breakfast Monday to Friday, weekend brunch on Saturday
+        and Sunday, weekday lunch Monday to Friday, and dinner Wednesday to Saturday</strong>.
+        The Lounge and sushi counter run longer, more flexible hours through the day and
+        evening, and the Garden terrace is seasonal. Official sources differ slightly on
+        exact opening and closing times, so confirm current hours when you book.
+      </p>
+
+      <h2>Dinner</h2>
+      <p>
+        Dinner in the Kitchen is à la carte — there is no regular tasting menu. Starters
+        run <strong>$18–$38</strong>, from a Caesar salad and white bean soup up to hamachi
+        crudo and the Park Board, with a seafood tower at $180 for the table. Mains run
+        <strong>$36–$70</strong>, plus large-format sharing plates. Prices below are from
+        the official dinner menu, checked December 2026:
+      </p>
+      <div class="overflow-x-auto rounded-xl border border-line my-6 not-prose">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-parchment text-left">
+              <th class="px-4 py-3 font-semibold">Dish</th>
+              <th class="px-4 py-3 font-semibold text-right">Official price</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-line bg-white">
+            <tr><td class="px-4 py-3">Caesar salad</td><td class="px-4 py-3 text-right whitespace-nowrap">$18</td></tr>
+            <tr><td class="px-4 py-3">White bean soup</td><td class="px-4 py-3 text-right whitespace-nowrap">$18</td></tr>
+            <tr><td class="px-4 py-3">Maitake mushrooms</td><td class="px-4 py-3 text-right whitespace-nowrap">$25</td></tr>
+            <tr><td class="px-4 py-3">Pork belly</td><td class="px-4 py-3 text-right whitespace-nowrap">$30</td></tr>
+            <tr><td class="px-4 py-3">Beef tartare</td><td class="px-4 py-3 text-right whitespace-nowrap">$32</td></tr>
+            <tr><td class="px-4 py-3">Foie gras torchon</td><td class="px-4 py-3 text-right whitespace-nowrap">$36</td></tr>
+            <tr><td class="px-4 py-3">Adobo mussels &amp; shrimp</td><td class="px-4 py-3 text-right whitespace-nowrap">$36</td></tr>
+            <tr><td class="px-4 py-3">Hamachi crudo</td><td class="px-4 py-3 text-right whitespace-nowrap">$38</td></tr>
+            <tr><td class="px-4 py-3">Seafood tower (for the table)</td><td class="px-4 py-3 text-right whitespace-nowrap">$180</td></tr>
+            <tr><td class="px-4 py-3">Red cabbage (vegetarian main)</td><td class="px-4 py-3 text-right whitespace-nowrap">$36</td></tr>
+            <tr><td class="px-4 py-3">Chicken breast</td><td class="px-4 py-3 text-right whitespace-nowrap">$40</td></tr>
+            <tr><td class="px-4 py-3">Duck confit</td><td class="px-4 py-3 text-right whitespace-nowrap">$44</td></tr>
+            <tr><td class="px-4 py-3">Chestnut agnolotti</td><td class="px-4 py-3 text-right whitespace-nowrap">$47</td></tr>
+            <tr><td class="px-4 py-3">Pork chop</td><td class="px-4 py-3 text-right whitespace-nowrap">$52</td></tr>
+            <tr><td class="px-4 py-3">Chilean sea bass</td><td class="px-4 py-3 text-right whitespace-nowrap">$54</td></tr>
+            <tr><td class="px-4 py-3">Lamb loin</td><td class="px-4 py-3 text-right whitespace-nowrap">$56</td></tr>
+            <tr><td class="px-4 py-3">New York strip, 8 oz</td><td class="px-4 py-3 text-right whitespace-nowrap">$60</td></tr>
+            <tr><td class="px-4 py-3">Ribeye, 12 oz</td><td class="px-4 py-3 text-right whitespace-nowrap">$68</td></tr>
+            <tr><td class="px-4 py-3">Filet, 10 oz</td><td class="px-4 py-3 text-right whitespace-nowrap">$70</td></tr>
+            <tr><td class="px-4 py-3">Whole snapper (sharing)</td><td class="px-4 py-3 text-right whitespace-nowrap">$150</td></tr>
+            <tr><td class="px-4 py-3">Smoked short rib (sharing)</td><td class="px-4 py-3 text-right whitespace-nowrap">$200</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Sides run $12–$15. Desserts are $12–$17 — ice cream and sorbet or an affogato at
+        $12, cookies and candies at $14, and apple crème brûlée, turon (the Filipino fried
+        banana roll) and Basque goat cheesecake at $16–$17.
+      </p>
+
+      <h2>Sushi &amp; the Lounge</h2>
+      <p>
+        The Lounge is where NoMI gets playful: a six-seat sushi counter, small plates with
+        Filipino inflections, and the lunch menu. Maki rolls run <strong>$22–$30</strong>
+        and nigiri or sashimi <strong>$8–$12 a piece</strong>. Lunch sandwiches run
+        <strong>$24–$38</strong>. From the official menus, checked December 2026:
+      </p>
+      <div class="overflow-x-auto rounded-xl border border-line my-6 not-prose">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-parchment text-left">
+              <th class="px-4 py-3 font-semibold">Dish</th>
+              <th class="px-4 py-3 font-semibold text-right">Official price</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-line bg-white">
+            <tr><td class="px-4 py-3">Longanisa deviled eggs</td><td class="px-4 py-3 text-right whitespace-nowrap">$22</td></tr>
+            <tr><td class="px-4 py-3">Karaage octopus</td><td class="px-4 py-3 text-right whitespace-nowrap">$32</td></tr>
+            <tr><td class="px-4 py-3">Maki rolls</td><td class="px-4 py-3 text-right whitespace-nowrap">$22–$30</td></tr>
+            <tr><td class="px-4 py-3">Tiger Roll</td><td class="px-4 py-3 text-right whitespace-nowrap">$28</td></tr>
+            <tr><td class="px-4 py-3">Nigiri / sashimi</td><td class="px-4 py-3 text-right whitespace-nowrap">$8–$12 / piece</td></tr>
+            <tr><td class="px-4 py-3">Chirashi</td><td class="px-4 py-3 text-right whitespace-nowrap">$34</td></tr>
+            <tr><td class="px-4 py-3">Sushi set, 12 pieces</td><td class="px-4 py-3 text-right whitespace-nowrap">$115</td></tr>
+            <tr><td class="px-4 py-3">NoMI Platter</td><td class="px-4 py-3 text-right whitespace-nowrap">$135</td></tr>
+            <tr><td class="px-4 py-3">Tofu banh mi (lunch)</td><td class="px-4 py-3 text-right whitespace-nowrap">$24</td></tr>
+            <tr><td class="px-4 py-3">Fried chicken sandwich (lunch)</td><td class="px-4 py-3 text-right whitespace-nowrap">$26</td></tr>
+            <tr><td class="px-4 py-3">NoMI Burger (lunch)</td><td class="px-4 py-3 text-right whitespace-nowrap">$28</td></tr>
+            <tr><td class="px-4 py-3">Lobster roll (lunch)</td><td class="px-4 py-3 text-right whitespace-nowrap">$38</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Breakfast and weekend brunch lean into the same influences: ube pancakes and a
+        breakfast sandwich at $24, eggs Benedict and smoked salmon at $30, steak and eggs
+        at $44, with smoothies at $14 and coffee or tea at $7–$8.
+      </p>
+
+      <h2>Awards, honestly</h2>
+      <p>
+        NoMI held a Michelin star in the inaugural Chicago guide (the 2011 edition) but
+        does not hold one today, whatever older marketing copy may suggest. It is a Forbes
+        Travel Guide 2026 Recommended Restaurant, and the hotel itself — Park Hyatt Chicago
+        — holds One MICHELIN Key for 2026, which is a hotel distinction, not a restaurant
+        star. A former NoMI chef, Christophe David, was a James Beard Best Chefs
+        semifinalist in 2009.
+      </p>
+
+      <h2>What we'd order</h2>
+      <p>If we had one meal here, this is how we'd play it:</p>
+      <ul>
+        <li><strong>To start:</strong> the hamachi crudo ($38) — it appears across the dinner, lounge and sushi menus, which tells you how central it is to the kitchen.</li>
+        <li><strong>The main event:</strong> duck confit ($44), a holdover from the restaurant's 2022 reopening menu that has earned its place.</li>
+        <li><strong>At the sushi counter:</strong> the Tiger Roll ($28), the roll Forbes singles out — book one of the six counter seats if you can.</li>
+        <li><strong>The Filipino thread:</strong> longanisa deviled eggs ($22) to share, and turon ($16) to finish — the dishes that make NoMI taste like nowhere else on the Mag Mile.</li>
+        <li><strong>The splurge:</strong> the seafood tower ($180) or the smoked short rib for the table ($200).</li>
+      </ul>
+
+      <h2>Planning your visit</h2>
+      <ul>
+        <li><strong>Dinner is Wednesday to Saturday only</strong> in the Kitchen — on other nights, the Lounge and sushi counter are your way in, and they run through the day.</li>
+        <li><strong>Ask for a window table.</strong> The seventh-floor room looks over the Water Tower and toward Lake Michigan; it is one of the great hotel dining views in Chicago.</li>
+        <li><strong>Seasonal formats:</strong> there is no regular tasting menu, but NoMI runs seasonal prix fixe events — for example Taste of NoMI, 22 January to 6 February 2027, at $75 for lunch, $95 for dinner and $70 for brunch.</li>
+        <li><strong>In summer,</strong> the Garden terrace is the seat to ask for; it closes for the winter season.</li>
+        <li><strong>Parking:</strong> valet is listed at $23 with validation (per OpenTable).</li>
+      </ul>
+
+      <h2>Official links</h2>
+      <ul>
+        <li><a href="https://www.nomichicago.com/" target="_blank" rel="noopener">Official restaurant site — NoMI Chicago</a></li>
+        <li><a href="https://www.nomichicago.com/menus" target="_blank" rel="noopener">Official online menus — NoMI Chicago</a> (dinner, lounge, sushi, breakfast, brunch; current prices)</li>
+        <li><a href="https://www.opentable.com/restaurant/profile/1479" target="_blank" rel="noopener">Reservations — OpenTable</a></li>
+      </ul>
+    </div>
+
+    <!-- Price disclaimer -->
+    <div class="mt-10 rounded-xl border border-gold/40 bg-gold/10 p-5 text-sm text-ink-soft leading-relaxed">
+      <p class="font-semibold text-ink mb-1">About these prices</p>
+      <p>
+        All prices above are from the <strong>official nomichicago.com menus, checked
+        December 2026</strong>. Menus are seasonal and prices change; always verify with
+        the restaurant before visiting.
+      </p>
+    </div>
+
+    <!-- Related guides -->
+    <div class="mt-10 rounded-2xl border border-line bg-white p-6 sm:p-8">
+      <h2 class="!mt-0 font-display text-xl font-bold">More Chicago guides</h2>
+      <ul class="mt-4 space-y-3 text-sm">
+        <li><a href="/best-hotel-restaurants-illinois/" class="text-gold-dark font-semibold hover:underline">The best hotel restaurants in Illinois →</a></li>
+        <li><a href="/adorn-menu/" class="text-gold-dark font-semibold hover:underline">Adorn at Four Seasons</a> <span class="text-ink-soft">— refined hotel dining</span></li>
+        <li><a href="/travelle-menu/" class="text-gold-dark font-semibold hover:underline">Travelle at The Langham</a> <span class="text-ink-soft">— all-day brasserie with river views</span></li>
+        <li><a href="/shanghai-terrace-menu/" class="text-gold-dark font-semibold hover:underline">Shanghai Terrace at The Peninsula</a> <span class="text-ink-soft">— Cantonese</span></li>
+      </ul>
+    </div>
+
+    <p class="mt-8 text-sm text-ink-soft">
+      <a href="/" class="text-gold-dark font-semibold hover:underline">← Back to all guides</a>
+    </p>
+  </article>
+</BaseLayout>

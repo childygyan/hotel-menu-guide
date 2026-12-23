@@ -1,0 +1,236 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "../styles/global.css";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  name: "The Surf Club Restaurant",
+  servesCuisine: ["Continental", "American"],
+  priceRange: "$$$$",
+  telephone: "+1-305-768-9440",
+  url: "https://www.surfclubrestaurant.com/",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "9011 Collins Avenue",
+    addressLocality: "Surfside",
+    addressRegion: "FL",
+    postalCode: "33154",
+    addressCountry: "US",
+  },
+  description:
+    "Thomas Keller's classic Continental restaurant inside the Four Seasons Hotel at The Surf Club in Surfside, Florida — one Michelin star, dinner only.",
+};
+---
+
+<BaseLayout
+  title="The Surf Club Restaurant Menu Guide (2026) — Prices, What to Order | Hotel Menu Guide"
+  description="An independent guide to The Surf Club Restaurant by Thomas Keller in Surfside, Florida: official à la carte prices (tableside Caesar, lobster Thermidor, True Ribeye, Wellington for two), hours, and visiting tips. Prices from the official menu, checked December 2026."
+  path="/surf-club-restaurant-menu/"
+  jsonLd={jsonLd}
+  ogImage="/images/surf-club-dining.webp"
+>
+  <article class="max-w-4xl mx-auto px-4 sm:px-6">
+    <img
+      src="/images/surf-club-dining.webp"
+      alt="Illustration of a classic Continental dining room at The Surf Club Restaurant"
+      class="w-full h-64 sm:h-96 object-cover rounded-2xl mt-8"
+      fetchpriority="high"
+    />
+
+    <p class="mt-8 text-xs font-semibold uppercase tracking-widest text-gold-dark">
+      Menu Guide · Surfside, Miami Beach
+    </p>
+    <h1 class="font-display text-3xl sm:text-5xl font-bold mt-2 leading-tight">
+      The Surf Club Restaurant — Menu Guide
+    </h1>
+    <p class="mt-3 text-sm text-ink-soft">By <span class="font-semibold text-ink">Firoz Khan</span> <span class="text-gold-dark">&middot;</span> FK Digital Media</p>
+    <p class="mt-4 text-lg text-ink-soft leading-relaxed">
+      The Surf Club Restaurant is chef Thomas Keller's first Florida venture, set inside
+      the Four Seasons Hotel at The Surf Club in Surfside — the historic beach club that
+      opened on New Year's Eve 1930 and once hosted Winston Churchill, Elizabeth Taylor
+      and Frank Sinatra. Opened in 2018, the restaurant serves a classic Continental menu
+      reinterpreted for contemporary guests: tableside Caesar salads, oysters Rockefeller,
+      lobster Thermidor and big sharing steaks, in a room of leather banquettes with live
+      music at the bar. It holds one Michelin star in the 2026 Florida guide (first awarded
+      in 2022) and was a James Beard Best New Restaurant semifinalist in 2019. Chef de
+      Cuisine Daniel Donado leads the kitchen day to day. Below is our independent
+      walkthrough of the menu with prices from the official published menu, checked
+      December 2026, plus what we'd order. Everything is written in our own words.
+    </p>
+
+    <!-- At a glance -->
+    <div class="mt-8 rounded-2xl border border-line bg-white p-6 sm:p-8">
+      <h2 class="!mt-0 font-display text-xl font-bold">At a glance</h2>
+      <dl class="mt-4 grid gap-3 sm:grid-cols-2 text-sm">
+        <div><dt class="font-semibold text-ink">Location</dt><dd class="text-ink-soft">9011 Collins Avenue, Surfside, FL 33154 (inside the Four Seasons Hotel at The Surf Club)</dd></div>
+        <div><dt class="font-semibold text-ink">Chef</dt><dd class="text-ink-soft">Thomas Keller; Chef de Cuisine Daniel Donado</dd></div>
+        <div><dt class="font-semibold text-ink">Cuisine</dt><dd class="text-ink-soft">Classic Continental</dd></div>
+        <div><dt class="font-semibold text-ink">Price level</dt><dd class="text-ink-soft">Expensive — starters $24–$48, mains $38–$125, sharing dishes to $245</dd></div>
+        <div><dt class="font-semibold text-ink">Reservations</dt><dd class="text-ink-soft">Via Resy; walk-ins accepted at the bar and part of the dining room</dd></div>
+        <div><dt class="font-semibold text-ink">Dress code</dt><dd class="text-ink-soft">Smart casual — jackets and ties not required (no shorts, flip-flops or baseball caps)</dd></div>
+      </dl>
+    </div>
+
+    <div class="prose-guide">
+      <h2>Hours</h2>
+      <p>
+        Dinner only, seven days a week. Per the restaurant's reservation page, hours are
+        <strong>Sunday–Wednesday 5:30–10:00 PM and Thursday–Saturday 5:30–10:30 PM</strong>.
+        Official listings differ slightly on exact times, so confirm when booking. There is
+        no breakfast, lunch or brunch service at this restaurant — those belong to the
+        hotel's other dining venues.
+      </p>
+
+      <h2>Starters</h2>
+      <p>
+        The opening section is a roll-call of grand Continental dining: chilled shellfish,
+        tableside salads and old-school hot starters. Most starters run
+        <strong>$24–$48</strong> on the official menu, with caviar service above that.
+      </p>
+      <div class="overflow-x-auto rounded-xl border border-line my-6 not-prose">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-parchment text-left">
+              <th class="px-4 py-3 font-semibold">Dish</th>
+              <th class="px-4 py-3 font-semibold text-right">Price</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-line bg-white">
+            <tr><td class="px-4 py-3">Deviled eggs</td><td class="px-4 py-3 text-right whitespace-nowrap">$5 each</td></tr>
+            <tr><td class="px-4 py-3">French onion dip with chips</td><td class="px-4 py-3 text-right whitespace-nowrap">$24</td></tr>
+            <tr><td class="px-4 py-3">Avocado Louie</td><td class="px-4 py-3 text-right whitespace-nowrap">$26</td></tr>
+            <tr><td class="px-4 py-3">Waldorf salad</td><td class="px-4 py-3 text-right whitespace-nowrap">$26</td></tr>
+            <tr><td class="px-4 py-3">Caesar salad, prepared tableside</td><td class="px-4 py-3 text-right whitespace-nowrap">$28</td></tr>
+            <tr><td class="px-4 py-3">Clam chowder</td><td class="px-4 py-3 text-right whitespace-nowrap">$32</td></tr>
+            <tr><td class="px-4 py-3">Crab cake</td><td class="px-4 py-3 text-right whitespace-nowrap">$34</td></tr>
+            <tr><td class="px-4 py-3">Prawn cocktail</td><td class="px-4 py-3 text-right whitespace-nowrap">$34</td></tr>
+            <tr><td class="px-4 py-3">Oysters Rockefeller</td><td class="px-4 py-3 text-right whitespace-nowrap">$35</td></tr>
+            <tr><td class="px-4 py-3">Steak tartare</td><td class="px-4 py-3 text-right whitespace-nowrap">$38</td></tr>
+            <tr><td class="px-4 py-3">Foie gras</td><td class="px-4 py-3 text-right whitespace-nowrap">$48</td></tr>
+            <tr><td class="px-4 py-3">Petit shellfish plateau</td><td class="px-4 py-3 text-right whitespace-nowrap">$78</td></tr>
+            <tr><td class="px-4 py-3">Regiis Ova Ossetra caviar</td><td class="px-4 py-3 text-right whitespace-nowrap">$185 / 30g</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Our take: the tableside Caesar is part dinner, part theatre, and the avocado Louie
+        is one of the house signatures. The deviled eggs at $5 each are the cheapest way
+        into a Thomas Keller dining room anywhere.
+      </p>
+
+      <h2>Pasta</h2>
+      <p>
+        A short pasta section sits between starters and mains, priced
+        <strong>$33–$55</strong>:
+      </p>
+      <div class="overflow-x-auto rounded-xl border border-line my-6 not-prose">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-parchment text-left">
+              <th class="px-4 py-3 font-semibold">Dish</th>
+              <th class="px-4 py-3 font-semibold text-right">Price</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-line bg-white">
+            <tr><td class="px-4 py-3">Bucatini pomodoro</td><td class="px-4 py-3 text-right whitespace-nowrap">$33</td></tr>
+            <tr><td class="px-4 py-3">Rigatoni Bolognese</td><td class="px-4 py-3 text-right whitespace-nowrap">$46</td></tr>
+            <tr><td class="px-4 py-3">Beef and mushroom lasagne</td><td class="px-4 py-3 text-right whitespace-nowrap">$46</td></tr>
+            <tr><td class="px-4 py-3">Fettuccine Alfredo with black winter truffles</td><td class="px-4 py-3 text-right whitespace-nowrap">$55</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Mains</h2>
+      <p>
+        Single mains run <strong>$38–$125</strong>, and the menu leans into sharing dishes
+        for two — roasted chicken, Dover sole, short rib Wellington — topping out at $245
+        for a Snake River Farms New York strip. There is no regular tasting menu; ordering
+        is à la carte, with prix fixe menus appearing only for holidays (Christmas Eve 2026,
+        for example, was priced at $355 per person before tax and service).
+      </p>
+      <div class="overflow-x-auto rounded-xl border border-line my-6 not-prose">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-parchment text-left">
+              <th class="px-4 py-3 font-semibold">Dish</th>
+              <th class="px-4 py-3 font-semibold text-right">Price</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-line bg-white">
+            <tr><td class="px-4 py-3">Eggplant Parmesan</td><td class="px-4 py-3 text-right whitespace-nowrap">$38</td></tr>
+            <tr><td class="px-4 py-3">Ora King salmon</td><td class="px-4 py-3 text-right whitespace-nowrap">$58</td></tr>
+            <tr><td class="px-4 py-3">European sea bass</td><td class="px-4 py-3 text-right whitespace-nowrap">$58</td></tr>
+            <tr><td class="px-4 py-3">Roasted chicken (serves two)</td><td class="px-4 py-3 text-right whitespace-nowrap">$88</td></tr>
+            <tr><td class="px-4 py-3">Veal chop</td><td class="px-4 py-3 text-right whitespace-nowrap">$90</td></tr>
+            <tr><td class="px-4 py-3">Maine lobster Thermidor</td><td class="px-4 py-3 text-right whitespace-nowrap">$92</td></tr>
+            <tr><td class="px-4 py-3">Lamb chops</td><td class="px-4 py-3 text-right whitespace-nowrap">$105</td></tr>
+            <tr><td class="px-4 py-3">True Ribeye</td><td class="px-4 py-3 text-right whitespace-nowrap">$125</td></tr>
+            <tr><td class="px-4 py-3">Dover sole meunière (serves two)</td><td class="px-4 py-3 text-right whitespace-nowrap">$145</td></tr>
+            <tr><td class="px-4 py-3">Prime beef short rib Wellington (serves two)</td><td class="px-4 py-3 text-right whitespace-nowrap">$160</td></tr>
+            <tr><td class="px-4 py-3">Snake River Farms New York strip (serves one or two)</td><td class="px-4 py-3 text-right whitespace-nowrap">$245</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Sides are <strong>$18 each</strong>, most sauces $12, and the sauce Périgourdine
+        $18. For dessert, the house signatures are the lemon meringue tart and the coconut
+        cake — but note that dessert prices aren't listed on the official menu, so ask your
+        server. (The hotel itself, separately from the restaurant, holds Forbes Travel
+        Guide Five-Star and AAA Five Diamond distinctions.)
+      </p>
+
+      <h2>What we'd order</h2>
+      <p>If we had one meal here, this is how we'd play it:</p>
+      <ul>
+        <li><strong>To start:</strong> the tableside Caesar ($28) — the room's signature piece of theatre — or the avocado Louie ($26), a house classic.</li>
+        <li><strong>The main event:</strong> the Maine lobster Thermidor ($92), about as Continental as it gets, done with Keller precision.</li>
+        <li><strong>For two:</strong> the prime beef short rib Wellington ($160) or the roasted chicken for two ($88) if you want the sharing ritual at a gentler price.</li>
+        <li><strong>The splurge:</strong> the True Ribeye ($125), one of the dishes the restaurant itself leads with.</li>
+        <li><strong>To finish:</strong> the lemon meringue tart or coconut cake — ask about prices, as they aren't on the published menu.</li>
+      </ul>
+
+      <h2>Planning your visit</h2>
+      <ul>
+        <li><strong>Book on Resy.</strong> Dinner is the only service and prime times go quickly; walk-ins are taken at the bar and part of the dining room if you're flexible.</li>
+        <li><strong>Dress smart casual.</strong> Jackets and ties are not required, but shorts, flip-flops and baseball caps are not welcome.</li>
+        <li><strong>Bringing wine:</strong> corkage is $125 per bottle, for up to three 750ml bottles not on the restaurant's list.</li>
+        <li><strong>Parking:</strong> valet is available at the hotel; street parking nearby is limited.</li>
+        <li><strong>Budget realistically:</strong> with starters around $30 and mains from $58, a comfortable dinner lands well above $100 per person before drinks, tax and tip.</li>
+      </ul>
+
+      <h2>Official links</h2>
+      <ul>
+        <li><a href="https://www.surfclubrestaurant.com/" target="_blank" rel="noopener">Official restaurant site — The Surf Club Restaurant</a></li>
+        <li><a href="https://www.surfclubrestaurant.com/menus" target="_blank" rel="noopener">Official menu — The Surf Club Restaurant</a> (current à la carte prices)</li>
+        <li><a href="https://resy.com/cities/surfside-fl/venues/the-surf-club-restaurant" target="_blank" rel="noopener">Reservations — Resy</a></li>
+      </ul>
+    </div>
+
+    <!-- Price disclaimer -->
+    <div class="mt-10 rounded-xl border border-gold/40 bg-gold/10 p-5 text-sm text-ink-soft leading-relaxed">
+      <p class="font-semibold text-ink mb-1">About these prices</p>
+      <p>
+        Prices above are from the <strong>official published menu, checked December
+        2026</strong>. Menus change seasonally and prices move — dessert prices are not
+        published on the official menu. Always verify current prices and hours with the
+        restaurant before visiting.
+      </p>
+    </div>
+
+    <!-- Related guides -->
+    <div class="mt-10 rounded-2xl border border-line bg-white p-6 sm:p-8">
+      <h2 class="!mt-0 font-display text-xl font-bold">More Florida guides</h2>
+      <ul class="mt-4 space-y-3 text-sm">
+        <li><a href="/best-hotel-restaurants-florida/" class="text-gold-dark font-semibold hover:underline">The best hotel restaurants in Florida →</a></li>
+        <li><a href="/jaya-menu/" class="text-gold-dark font-semibold hover:underline">Jaya at The Setai</a> <span class="text-ink-soft">— Asian, Miami Beach</span></li>
+        <li><a href="/los-fuegos-menu/" class="text-gold-dark font-semibold hover:underline">Los Fuegos at Faena</a> <span class="text-ink-soft">— Francis Mallmann's live-fire cooking</span></li>
+        <li><a href="/prime-54-menu/" class="text-gold-dark font-semibold hover:underline">Prime 54 at Fontainebleau</a> <span class="text-ink-soft">— Miami Beach steakhouse</span></li>
+      </ul>
+    </div>
+
+    <p class="mt-8 text-sm text-ink-soft">
+      <a href="/" class="text-gold-dark font-semibold hover:underline">← Back to all guides</a>
+    </p>
+  </article>
+</BaseLayout>

@@ -9,12 +9,13 @@ const jsonLd = {
   description:
     "Our picks for the best hotel restaurants in Illinois, each with an original menu guide.",
   itemListElement: [
-    { "@type": "ListItem", position: 1, url: "https://hotel-menu-guide.pages.dev/shanghai-terrace-menu/", name: "Shanghai Terrace at The Peninsula Chicago" },
-    { "@type": "ListItem", position: 2, url: "https://hotel-menu-guide.pages.dev/travelle-menu/", name: "Travelle at The Langham Chicago" },
-    { "@type": "ListItem", position: 3, url: "https://hotel-menu-guide.pages.dev/adorn-menu/", name: "Adorn at Four Seasons Hotel Chicago" },
-    { "@type": "ListItem", position: 4, url: "https://hotel-menu-guide.pages.dev/torali-menu/", name: "Torali at The Ritz-Carlton, Chicago" },
-    { "@type": "ListItem", position: 5, url: "https://hotel-menu-guide.pages.dev/cindys-menu/", name: "Cindy's at Chicago Athletic Association" },
-    { "@type": "ListItem", position: 6, url: "https://hotel-menu-guide.pages.dev/the-ives-menu/", name: "The Ives at Chicago Athletic Association" },
+    { "@type": "ListItem", position: 1, url: "https://hotelmenuguide.org/shanghai-terrace-menu/", name: "Shanghai Terrace at The Peninsula Chicago" },
+    { "@type": "ListItem", position: 2, url: "https://hotelmenuguide.org/travelle-menu/", name: "Travelle at The Langham Chicago" },
+    { "@type": "ListItem", position: 3, url: "https://hotelmenuguide.org/adorn-menu/", name: "Adorn at Four Seasons Hotel Chicago" },
+    { "@type": "ListItem", position: 4, url: "https://hotelmenuguide.org/torali-menu/", name: "Torali at The Ritz-Carlton, Chicago" },
+    { "@type": "ListItem", position: 5, url: "https://hotelmenuguide.org/cindys-menu/", name: "Cindy's at Chicago Athletic Association" },
+    { "@type": "ListItem", position: 6, url: "https://hotelmenuguide.org/the-ives-menu/", name: "The Ives at Chicago Athletic Association" },
+    { "@type": "ListItem", position: 7, url: "https://hotelmenuguide.org/nomi-menu/", name: "NoMI at Park Hyatt Chicago" },
   ],
 };
 
@@ -67,12 +68,20 @@ const guides = [
     title: "The Ives",
     text: "The modern grill room that replaced Cherry Circle Room in May 2026 — tableside-carved wagyu prime rib around $82, a $38 roving relish cart, and chef-partner Chris Pandel. Our guide has the details.",
   },
+  {
+    href: "/nomi-menu/",
+    img: "/images/nomi-dining.webp",
+    alt: "Illustration of a modern dining room with skyline views at NoMI Chicago",
+    tag: "Magnificent Mile · Park Hyatt",
+    title: "NoMI",
+    text: "Seventh-floor dining over Michigan Avenue — modern American cooking with Filipino and Japanese touches, a six-seat sushi counter, and official prices throughout. Our guide covers dinner, sushi, and brunch.",
+  },
 ];
 ---
 
 <BaseLayout
-  title="Best Hotel Restaurants in Illinois — 6 Great Guides"
-  description="Our picks for the best hotel restaurants in Illinois: Shanghai Terrace, Travelle, Adorn, Torali, Cindy's, and The Ives — each with an original menu guide."
+  title="Best Hotel Restaurants in Illinois — 7 Great Guides"
+  description="Our picks for the best hotel restaurants in Illinois: Shanghai Terrace, Travelle, Adorn, Torali, Cindy's, The Ives, and NoMI — each with an original menu guide."
   path="/best-hotel-restaurants-illinois/"
   jsonLd={jsonLd}
   ogImage="/images/illinois-hotel-dining.webp"

@@ -1,0 +1,259 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "../styles/global.css";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  name: "Ai Fiori",
+  servesCuisine: ["Italian", "French", "Contemporary"],
+  priceRange: "$$$$",
+  telephone: "+1-212-613-8660",
+  url: "https://aifiorinyc.com/",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "400 5th Avenue, 2nd Level",
+    addressLocality: "New York",
+    addressRegion: "NY",
+    postalCode: "10018",
+    addressCountry: "US",
+  },
+  description:
+    "Ai Fiori at The Langham, New York — a French- and Italian-Riviera dining room on Fifth Avenue known for handmade pasta and a four-course prix fixe.",
+};
+---
+
+<BaseLayout
+  title="Ai Fiori Menu Guide (2026) — Prices, Prix Fixe, What to Order | Hotel Menu Guide"
+  description="An independent guide to Ai Fiori at The Langham, New York: the $145 four-course prix fixe, $54 business lunch, handmade pastas and mains with official menu prices, hours, and visiting tips. Prices checked December 2026."
+  path="/ai-fiori-menu/"
+  jsonLd={jsonLd}
+  ogImage="/images/ai-fiori-dining.webp"
+>
+  <article class="max-w-4xl mx-auto px-4 sm:px-6">
+    <img
+      src="/images/ai-fiori-dining.webp"
+      alt="Illustration of an elegant Italian-French dining room at Ai Fiori"
+      class="w-full h-64 sm:h-96 object-cover rounded-2xl mt-8"
+      fetchpriority="high"
+    />
+
+    <p class="mt-8 text-xs font-semibold uppercase tracking-widest text-gold-dark">
+      Menu Guide · Midtown Manhattan
+    </p>
+    <h1 class="font-display text-3xl sm:text-5xl font-bold mt-2 leading-tight">
+      Ai Fiori — Menu Guide
+    </h1>
+    <p class="mt-3 text-sm text-ink-soft">By <span class="font-semibold text-ink">Firoz Khan</span> <span class="text-gold-dark">&middot;</span> FK Digital Media</p>
+    <p class="mt-4 text-lg text-ink-soft leading-relaxed">
+      Ai Fiori — Italian for "among the flowers" — is the second-floor dining room of
+      The Langham, New York, on Fifth Avenue between 36th and 37th Streets. Opened in
+      November 2010 by chef Michael White (who left the Altamarea Group in 2021), it
+      now cooks in a French- and Italian-Riviera idiom: coastal small plates, an
+      expanded vegetable section, and the handmade pastas the room built its name on.
+      The kitchen is led by Altamarea corporate executive chef Lauren DeSteno, named
+      executive chef on the current menu; Rose Noel was named executive chef in early
+      2026. Below is our independent walkthrough of the menu with prices taken from
+      the restaurant's official published menus, checked December 2026, plus what we'd
+      order. Everything is written in our own words.
+    </p>
+
+    <!-- At a glance -->
+    <div class="mt-8 rounded-2xl border border-line bg-white p-6 sm:p-8">
+      <h2 class="!mt-0 font-display text-xl font-bold">At a glance</h2>
+      <dl class="mt-4 grid gap-3 sm:grid-cols-2 text-sm">
+        <div><dt class="font-semibold text-ink">Location</dt><dd class="text-ink-soft">400 5th Avenue, 2nd Level, New York, NY 10018 (inside The Langham, New York)</dd></div>
+        <div><dt class="font-semibold text-ink">Chef</dt><dd class="text-ink-soft">Lauren DeSteno, Altamarea corporate executive chef (named executive chef on the current menu)</dd></div>
+        <div><dt class="font-semibold text-ink">Cuisine</dt><dd class="text-ink-soft">Modern French and Italian Riviera</dd></div>
+        <div><dt class="font-semibold text-ink">Price level</dt><dd class="text-ink-soft">Four-course prix fixe $145; à la carte mains $50–$85</dd></div>
+        <div><dt class="font-semibold text-ink">Reservations</dt><dd class="text-ink-soft">Via SevenRooms (official); also listed on OpenTable</dd></div>
+        <div><dt class="font-semibold text-ink">Phone</dt><dd class="text-ink-soft">+1 (212) 613-8660</dd></div>
+      </dl>
+    </div>
+
+    <div class="prose-guide">
+      <h2>Hours</h2>
+      <p>
+        Per the official site (checked December 2026): <strong>breakfast Mon–Fri
+        7:00–11:00 AM, Sat–Sun 7:30–11:30 AM; lunch Mon–Fri 12:00–2:30 PM; dinner Sun
+        5:00–9:00 PM, Mon–Thu 5:00–9:30 PM, Fri–Sat 5:00–9:45 PM.</strong> There is no
+        regular weekend brunch or lunch — weekend service is breakfast until 11:30 AM,
+        then dinner.
+      </p>
+
+      <h2>The prix fixe and set menus</h2>
+      <p>
+        Dinner offers a choice of à la carte or a <strong>four-course prix fixe at
+        $145</strong> (Monday–Saturday after 5:00 PM); there is no regular longer
+        tasting menu. Weekday lunch runs a <strong>two-course business lunch at
+        $54</strong>, and Sunday evenings bring a <strong>three-course Sunday Supper
+        at $70</strong> (5:00–9:00 PM) — the gentlest-priced way into the room. Two
+        standing offers are worth knowing: <strong>Martini Hour</strong> at Bar Fiori,
+        Monday–Friday 5:00–6:00 PM, pairs a martini with the Fiori Burger or a
+        half-dozen oysters for $40, and <strong>No Corkage Mondays</strong> waive the
+        corkage fee if you bring your own bottle.
+      </p>
+
+      <h2>Starters &amp; crudi</h2>
+      <p>
+        The opening section mixes Riviera small plates with raw-bar luxury. Reported
+        prices on the official dinner menu run <strong>$24–$47</strong> before caviar
+        service, which climbs to $350 for Oscietra.
+      </p>
+      <div class="overflow-x-auto rounded-xl border border-line my-6 not-prose">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-parchment text-left">
+              <th class="px-4 py-3 font-semibold">Dish</th>
+              <th class="px-4 py-3 font-semibold text-right">Official menu price</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-line bg-white">
+            <tr><td class="px-4 py-3">Insalata</td><td class="px-4 py-3 text-right whitespace-nowrap">$24</td></tr>
+            <tr><td class="px-4 py-3">Steelhead trout</td><td class="px-4 py-3 text-right whitespace-nowrap">$29</td></tr>
+            <tr><td class="px-4 py-3">Lobster bisque</td><td class="px-4 py-3 text-right whitespace-nowrap">$29</td></tr>
+            <tr><td class="px-4 py-3">Hamachi</td><td class="px-4 py-3 text-right whitespace-nowrap">$31</td></tr>
+            <tr><td class="px-4 py-3">Oysters</td><td class="px-4 py-3 text-right whitespace-nowrap">$34 / $56</td></tr>
+            <tr><td class="px-4 py-3">Tuna tartare Niçoise</td><td class="px-4 py-3 text-right whitespace-nowrap">$36</td></tr>
+            <tr><td class="px-4 py-3">Beef tartare</td><td class="px-4 py-3 text-right whitespace-nowrap">$38</td></tr>
+            <tr><td class="px-4 py-3">Grilled octopus</td><td class="px-4 py-3 text-right whitespace-nowrap">$38</td></tr>
+            <tr><td class="px-4 py-3">Foie gras mousse</td><td class="px-4 py-3 text-right whitespace-nowrap">$42</td></tr>
+            <tr><td class="px-4 py-3">Passera e Caviale</td><td class="px-4 py-3 text-right whitespace-nowrap">$47</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Our take: the Passera e Caviale is the starter the hotel itself highlights,
+        and the beef tartare is the other name that keeps coming up. Sides are $18.
+      </p>
+
+      <h2>Handmade pasta</h2>
+      <p>
+        Pasta is the heart of Ai Fiori, and the list is priced with unusual honesty
+        for Midtown: most shapes sit between <strong>$41 and $46</strong>, with one
+        deliberate outlier — the truffle tagliatelle at $165.
+      </p>
+      <div class="overflow-x-auto rounded-xl border border-line my-6 not-prose">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-parchment text-left">
+              <th class="px-4 py-3 font-semibold">Dish</th>
+              <th class="px-4 py-3 font-semibold text-right">Official menu price</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-line bg-white">
+            <tr><td class="px-4 py-3">Campanelle</td><td class="px-4 py-3 text-right whitespace-nowrap">$41</td></tr>
+            <tr><td class="px-4 py-3">Quadrotti</td><td class="px-4 py-3 text-right whitespace-nowrap">$41</td></tr>
+            <tr><td class="px-4 py-3">Epaulettes</td><td class="px-4 py-3 text-right whitespace-nowrap">$44</td></tr>
+            <tr><td class="px-4 py-3">Culurgiones</td><td class="px-4 py-3 text-right whitespace-nowrap">$44</td></tr>
+            <tr><td class="px-4 py-3">Trofie Nero</td><td class="px-4 py-3 text-right whitespace-nowrap">$45</td></tr>
+            <tr><td class="px-4 py-3">Blue crab spaghetti</td><td class="px-4 py-3 text-right whitespace-nowrap">$45</td></tr>
+            <tr><td class="px-4 py-3">Risotto</td><td class="px-4 py-3 text-right whitespace-nowrap">$46</td></tr>
+            <tr><td class="px-4 py-3">Truffle tagliatelle</td><td class="px-4 py-3 text-right whitespace-nowrap">$165</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Our take: the Trofie Nero and the blue crab spaghetti are the signatures
+        regulars name first, with the Epaulettes close behind. If you only order one
+        course here, make it a pasta.
+      </p>
+
+      <h2>Mains</h2>
+      <p>
+        Main courses lean coastal — branzino, scallops, halibut, Maine lobster —
+        with lamb and dry-aged beef for the landward side of the table. Prices run
+        <strong>$50–$85</strong>, plus a 40 oz tomahawk at $285 for the table.
+      </p>
+      <div class="overflow-x-auto rounded-xl border border-line my-6 not-prose">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-parchment text-left">
+              <th class="px-4 py-3 font-semibold">Dish</th>
+              <th class="px-4 py-3 font-semibold text-right">Official menu price</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-line bg-white">
+            <tr><td class="px-4 py-3">Escarole involtini</td><td class="px-4 py-3 text-right whitespace-nowrap">$50</td></tr>
+            <tr><td class="px-4 py-3">Branzino</td><td class="px-4 py-3 text-right whitespace-nowrap">$54</td></tr>
+            <tr><td class="px-4 py-3">Scallops</td><td class="px-4 py-3 text-right whitespace-nowrap">$54</td></tr>
+            <tr><td class="px-4 py-3">Halibut</td><td class="px-4 py-3 text-right whitespace-nowrap">$58</td></tr>
+            <tr><td class="px-4 py-3">Maine lobster</td><td class="px-4 py-3 text-right whitespace-nowrap">$58</td></tr>
+            <tr><td class="px-4 py-3">Colorado lamb</td><td class="px-4 py-3 text-right whitespace-nowrap">$66</td></tr>
+            <tr><td class="px-4 py-3">60-day dry-aged NY strip</td><td class="px-4 py-3 text-right whitespace-nowrap">$85</td></tr>
+            <tr><td class="px-4 py-3">40 oz tomahawk</td><td class="px-4 py-3 text-right whitespace-nowrap">$285</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Breakfast, lunch &amp; desserts</h2>
+      <ul>
+        <li><strong>Breakfast</strong> is a proper hotel spread: parfait $19, avocado toast or French toast $26, pancakes or smoked salmon $29, omelette $36, the full Americana $38; croissants $7 ($9 filled), coffee $7, cappuccino $8, Mimosa or Bellini $18.</li>
+        <li><strong>Business lunch ($54, two courses)</strong> carries supplements worth knowing: Passera e Caviale +$20, Trofie Nero +$15, cold poached lobster on the Fiori Salad +$18.</li>
+        <li><strong>Desserts are a flat $20</strong> — tiramisu, chocolate tart, semifreddo, formaggi, affogato, berries, apple galette — with gelati and sorbetti at $7 for one scoop or $17 for three. The pastry kitchen is led by executive pastry chef Katie Conklin.</li>
+      </ul>
+
+      <h2>Awards, honestly</h2>
+      <p>
+        Ai Fiori held a Michelin star through the 2021 guide but lost it in 2022 and
+        does not currently hold one — older listings calling it Michelin-starred (or
+        "Chef Michael White's restaurant") are out of date. What it does hold:
+        <strong>Forbes Travel Guide Four-Star</strong> and <strong>AAA Four
+        Diamond</strong> ratings for 2026, and a Wine Spectator Grand Award wine list
+        of more than 1,000 selections.
+      </p>
+
+      <h2>What we'd order</h2>
+      <p>If we had one meal here, this is how we'd play it:</p>
+      <ul>
+        <li><strong>To start:</strong> the Passera e Caviale ($47) — the dish the hotel puts forward as a signature.</li>
+        <li><strong>The main event:</strong> the Trofie Nero ($45). Handmade pasta is what this room does best, and this is its calling card.</li>
+        <li><strong>The splurge:</strong> the four-course prix fixe ($145) if you want the full arc of the kitchen, or the truffle tagliatelle ($165) shared as a middle course.</li>
+        <li><strong>The value play:</strong> Sunday Supper ($70 for three courses) or the weekday business lunch ($54) — same room, gentler bill.</li>
+        <li><strong>To finish:</strong> any of the $20 dolci; the tiramisu is the classic call.</li>
+      </ul>
+
+      <h2>Planning your visit</h2>
+      <ul>
+        <li><strong>Book through SevenRooms</strong>, the restaurant's official reservation channel; it is also listed on OpenTable.</li>
+        <li><strong>Dress code</strong> is smart casual (OpenTable lists smart casual; Forbes describes it as business casual) — polished, but no jacket requirement is stated.</li>
+        <li><strong>Weekends are dinner-only</strong> beyond breakfast, so plan a Saturday visit around the evening service (5:00–9:45 PM).</li>
+        <li><strong>Wine lovers:</strong> the Grand Award list runs past 1,000 selections — and on Mondays corkage is waived if you'd rather bring a bottle.</li>
+        <li><strong>Budget realistically:</strong> à la carte, a starter, pasta and dessert lands around $110–$130 per person before drinks and tip; the $145 prix fixe is the predictable-celebration option.</li>
+      </ul>
+
+      <h2>Official links</h2>
+      <ul>
+        <li><a href="https://aifiorinyc.com/" target="_blank" rel="noopener">Official restaurant site — Ai Fiori</a></li>
+        <li><a href="https://www.aifiorinyc.com/menu/dinner" target="_blank" rel="noopener">Official dinner menu — Ai Fiori</a> (current prices)</li>
+        <li><a href="https://www.langhamhotels.com/en/the-langham/new-york/dine/ai-fiori/" target="_blank" rel="noopener">Ai Fiori at The Langham, New York</a></li>
+        <li><a href="https://www.sevenrooms.com/explore/aifiori/reservations/create/details" target="_blank" rel="noopener">Reservations — SevenRooms (official)</a></li>
+      </ul>
+    </div>
+
+    <!-- Price disclaimer -->
+    <div class="mt-10 rounded-xl border border-gold/40 bg-gold/10 p-5 text-sm text-ink-soft leading-relaxed">
+      <p class="font-semibold text-ink mb-1">About these prices</p>
+      <p>
+        All prices above are from the <strong>restaurant's official published menus,
+        checked December 2026</strong>. Menus are seasonal and prices change — always
+        verify current prices with the restaurant before visiting.
+      </p>
+    </div>
+
+    <!-- Related guides -->
+    <div class="mt-10 rounded-2xl border border-line bg-white p-6 sm:p-8">
+      <h2 class="!mt-0 font-display text-xl font-bold">More New York guides</h2>
+      <ul class="mt-4 space-y-3 text-sm">
+        <li><a href="/best-hotel-restaurants-nyc/" class="text-gold-dark font-semibold hover:underline">The best hotel restaurants in New York →</a></li>
+        <li><a href="/le-coucou-menu/" class="text-gold-dark font-semibold hover:underline">Le Coucou at 11 Howard</a> <span class="text-ink-soft">— classic French</span></li>
+        <li><a href="/the-mark-menu/" class="text-gold-dark font-semibold hover:underline">The Mark Restaurant by Jean-Georges</a> <span class="text-ink-soft">— Upper East Side fine dining</span></li>
+        <li><a href="/majorelle-menu/" class="text-gold-dark font-semibold hover:underline">Majorelle at The Lowell</a> <span class="text-ink-soft">— French-Mediterranean</span></li>
+      </ul>
+    </div>
+
+    <p class="mt-8 text-sm text-ink-soft">
+      <a href="/" class="text-gold-dark font-semibold hover:underline">← Back to all guides</a>
+    </p>
+  </article>
+</BaseLayout>

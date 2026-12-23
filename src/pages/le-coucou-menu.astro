@@ -1,0 +1,202 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "../styles/global.css";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  name: "Le Coucou",
+  servesCuisine: ["French"],
+  priceRange: "$$$$",
+  telephone: "+1-212-271-4252",
+  url: "https://www.lecoucou.com/",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "138 Lafayette St",
+    addressLocality: "New York",
+    addressRegion: "NY",
+    postalCode: "10013",
+    addressCountry: "US",
+  },
+  description:
+    "Le Coucou at 11 Howard in SoHo — chef Daniel Rose's classic French dining room, opened in 2016 and named James Beard Best New Restaurant in 2017.",
+};
+---
+
+<BaseLayout
+  title="Le Coucou Menu Guide (2026) — Prices, Prix Fixe, What to Order | Hotel Menu Guide"
+  description="An independent guide to Le Coucou at 11 Howard in SoHo, NYC: reported lunch prix fixe and dinner prices, signature dishes, hours, and booking tips. Prices reported from official menus checked October–December 2026."
+  path="/le-coucou-menu/"
+  jsonLd={jsonLd}
+  ogImage="/images/le-coucou-dining.webp"
+>
+  <article class="max-w-4xl mx-auto px-4 sm:px-6">
+    <img
+      src="/images/le-coucou-dining.webp"
+      alt="Illustration of a candlelit French dining room at Le Coucou"
+      class="w-full h-64 sm:h-96 object-cover rounded-2xl mt-8"
+      fetchpriority="high"
+    />
+
+    <p class="mt-8 text-xs font-semibold uppercase tracking-widest text-gold-dark">
+      Menu Guide · SoHo, Manhattan
+    </p>
+    <h1 class="font-display text-3xl sm:text-5xl font-bold mt-2 leading-tight">
+      Le Coucou — Menu Guide
+    </h1>
+    <p class="mt-3 text-sm text-ink-soft">By <span class="font-semibold text-ink">Firoz Khan</span> <span class="text-gold-dark">&middot;</span> FK Digital Media</p>
+    <p class="mt-4 text-lg text-ink-soft leading-relaxed">
+      Le Coucou is chef Daniel Rose's classic French dining room inside 11 Howard in SoHo,
+      at 138 Lafayette Street — whitewashed brick, candlelight, an open kitchen, and a red
+      neon bird watching over the room. Opened in June 2016 as Rose's first US restaurant
+      (a collaboration with Stephen Starr), it was named James Beard Best New Restaurant
+      in 2017 and held a Michelin star for seven straight years — until the 2026 New York
+      selection announced on 14 December 2026, when it lost the star. That changes the
+      label, not the cooking: this remains one of the city's defining French rooms. Below
+      is our independent walkthrough of the menu and what we'd order, in our own words.
+    </p>
+
+    <!-- At a glance -->
+    <div class="mt-8 rounded-2xl border border-line bg-white p-6 sm:p-8">
+      <h2 class="!mt-0 font-display text-xl font-bold">At a glance</h2>
+      <dl class="mt-4 grid gap-3 sm:grid-cols-2 text-sm">
+        <div><dt class="font-semibold text-ink">Location</dt><dd class="text-ink-soft">138 Lafayette St, New York, NY 10013 (inside 11 Howard, SoHo)</dd></div>
+        <div><dt class="font-semibold text-ink">Chef</dt><dd class="text-ink-soft">Daniel Rose</dd></div>
+        <div><dt class="font-semibold text-ink">Cuisine</dt><dd class="text-ink-soft">Classic French</dd></div>
+        <div><dt class="font-semibold text-ink">Price level</dt><dd class="text-ink-soft">Expensive — lunch prix fixe from $81; dinner mains roughly $51–$110</dd></div>
+        <div><dt class="font-semibold text-ink">Reservations</dt><dd class="text-ink-soft">Via Resy, up to 28 days ahead; $50 per guest for late cancellation</dd></div>
+        <div><dt class="font-semibold text-ink">Dress code</dt><dd class="text-ink-soft">Elegant / smart casual; jackets not required (last stated policy)</dd></div>
+        <div><dt class="font-semibold text-ink">Phone</dt><dd class="text-ink-soft">+1 (212) 271-4252</dd></div>
+        <div><dt class="font-semibold text-ink">Awards</dt><dd class="text-ink-soft">James Beard Best New Restaurant 2017; Michelin-starred for seven years until December 2026</dd></div>
+      </dl>
+    </div>
+
+    <div class="prose-guide">
+      <h2>Hours</h2>
+      <p>
+        Lunch and dinner only — no breakfast, brunch, or afternoon tea service.
+        <strong>Lunch Saturday–Thursday 11:30 AM–2:30 PM, Friday 11:30 AM–2:00 PM;
+        dinner Sunday–Thursday 5:00–10:00 PM, Friday–Saturday 5:00–11:00 PM</strong>
+        (checked November–December 2026; hours can shift, so confirm when booking).
+      </p>
+
+      <h2>Lunch prix fixe</h2>
+      <p>
+        Lunch runs as a set menu rather than à la carte. Reported prices from the official
+        menu as checked in October and December 2026:
+      </p>
+      <div class="overflow-x-auto rounded-xl border border-line my-6 not-prose">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-parchment text-left">
+              <th class="px-4 py-3 font-semibold">Lunch format</th>
+              <th class="px-4 py-3 font-semibold text-right">Reported price</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-line bg-white">
+            <tr><td class="px-4 py-3">Two courses</td><td class="px-4 py-3 text-right whitespace-nowrap">$81</td></tr>
+            <tr><td class="px-4 py-3">Three courses</td><td class="px-4 py-3 text-right whitespace-nowrap">$125</td></tr>
+            <tr><td class="px-4 py-3">A Very Coucou Lunch</td><td class="px-4 py-3 text-right whitespace-nowrap">$150</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Supplements are where lunch can climb: the tartare de bœuf with caviar adds a
+        reported $68, lobster and avocado $19, and Maine lobster $29. Even without them,
+        the two-course lunch is the gentlest way into this room.
+      </p>
+
+      <h2>Dinner</h2>
+      <p>
+        Dinner offers both à la carte and a set format. <strong>A Very Coucou Dinner is
+        reported at $220</strong>, with a wine accompaniment at $145 or $345 and a
+        non-alcoholic pairing at $115. À la carte mains run roughly <strong>$51–$110</strong>.
+        Reported examples from the official menu as checked in late 2026:
+      </p>
+      <div class="overflow-x-auto rounded-xl border border-line my-6 not-prose">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-parchment text-left">
+              <th class="px-4 py-3 font-semibold">Dish</th>
+              <th class="px-4 py-3 font-semibold text-right">Reported price</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-line bg-white">
+            <tr><td class="px-4 py-3">Poireaux vinaigrette</td><td class="px-4 py-3 text-right whitespace-nowrap">$21</td></tr>
+            <tr><td class="px-4 py-3">Pâté en croûte</td><td class="px-4 py-3 text-right whitespace-nowrap">$24</td></tr>
+            <tr><td class="px-4 py-3">Quenelle de brochet</td><td class="px-4 py-3 text-right whitespace-nowrap">$35</td></tr>
+            <tr><td class="px-4 py-3">Halibut beurre blanc</td><td class="px-4 py-3 text-right whitespace-nowrap">$51</td></tr>
+            <tr><td class="px-4 py-3">Tout le lapin</td><td class="px-4 py-3 text-right whitespace-nowrap">$69</td></tr>
+            <tr><td class="px-4 py-3">Dover sole meunière</td><td class="px-4 py-3 text-right whitespace-nowrap">$92</td></tr>
+            <tr><td class="px-4 py-3">Maine lobster</td><td class="px-4 py-3 text-right whitespace-nowrap">$95</td></tr>
+            <tr><td class="px-4 py-3">Tartare de bœuf with caviar</td><td class="px-4 py-3 text-right whitespace-nowrap">$98</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Groups should note the house rules: parties of 7–10 take a mandatory four-course
+        prix fixe (reported $240), parties of 11 or more are lunch-only, and large-group
+        dinners are buyout-only.
+      </p>
+
+      <h2>Desserts</h2>
+      <p>
+        Reported dessert prices run <strong>$18–$23</strong> — baba au rhum at $18, île
+        flottante at $21, and a chocolate tart at $23. The baba is the classic French
+        finish and the one we'd pick.
+      </p>
+
+      <h2>What we'd order</h2>
+      <p>If we had one meal here, this is how we'd play it:</p>
+      <ul>
+        <li><strong>To start:</strong> the quenelle de brochet — the pike mousse in lobster sauce is one of the dishes the house itself puts forward, and it's the clearest link to the classic French canon Rose cooks from.</li>
+        <li><strong>The main event:</strong> tout le lapin, another house signature, if you eat rabbit; otherwise the Dover sole meunière for the full old-school tableside register.</li>
+        <li><strong>The splurge:</strong> the tartare de bœuf with caviar — at a reported $98 at dinner it's priced like a main, because it is one.</li>
+        <li><strong>The value play:</strong> the two-course lunch prix fixe at $81 — the same room and kitchen for a fraction of a dinner bill.</li>
+        <li><strong>To finish:</strong> baba au rhum.</li>
+      </ul>
+
+      <h2>Planning your visit</h2>
+      <ul>
+        <li><strong>Book on Resy, 28 days out.</strong> Reservations open 28 days ahead for parties of 1–6; larger parties book by phone. Cancelling inside 24 hours costs $50 per guest, so don't hold a table speculatively.</li>
+        <li><strong>About the Michelin star:</strong> Le Coucou held one star for seven years and lost it in the 2026 selection announced 14 December 2026. If a current star matters to your choice, know that it no longer has one; the James Beard Best New Restaurant award (2017) stands.</li>
+        <li><strong>Dress elegant, not formal.</strong> The last stated policy is elegant/smart casual for a New York night out, with jackets not required.</li>
+        <li><strong>Lunch vs. dinner:</strong> lunch is prix fixe only; dinner is where the full à la carte and the $220 Very Coucou Dinner live.</li>
+        <li><strong>The room is half the point:</strong> Roman and Williams designed the whitewashed-brick, candlelit space with its open kitchen and Dean Barger mural — ask for a table where you can see the room.</li>
+      </ul>
+
+      <h2>Official links</h2>
+      <ul>
+        <li><a href="https://www.lecoucou.com/" target="_blank" rel="noopener">Official restaurant site — Le Coucou</a></li>
+        <li><a href="https://resy.com/cities/new-york-ny/venues/le-coucou" target="_blank" rel="noopener">Reservations — Resy</a> (28 days ahead; $50 per guest late-cancellation fee)</li>
+      </ul>
+    </div>
+
+    <!-- Price disclaimer -->
+    <div class="mt-10 rounded-xl border border-gold/40 bg-gold/10 p-5 text-sm text-ink-soft leading-relaxed">
+      <p class="font-semibold text-ink mb-1">About these prices</p>
+      <p>
+        Prices above are <strong>reported figures from late 2026</strong> (official menus as
+        checked in October and December 2026), not read by us from a published official
+        price list — Le Coucou does not publish a standalone priced menu we could verify.
+        Menus change seasonally and prices move; always verify current prices with the
+        restaurant before visiting.
+      </p>
+    </div>
+
+    <!-- Related guides -->
+    <div class="mt-10 rounded-2xl border border-line bg-white p-6 sm:p-8">
+      <h2 class="!mt-0 font-display text-xl font-bold">More New York guides</h2>
+      <ul class="mt-4 space-y-3 text-sm">
+        <li><a href="/best-hotel-restaurants-nyc/" class="text-gold-dark font-semibold hover:underline">The best hotel restaurants in New York City →</a></li>
+        <li><a href="/ai-fiori-menu/" class="text-gold-dark font-semibold hover:underline">Ai Fiori at The Langham</a> <span class="text-ink-soft">— Italian Riviera fine dining</span></li>
+        <li><a href="/temple-court-menu/" class="text-gold-dark font-semibold hover:underline">Temple Court at The Beekman</a> <span class="text-ink-soft">— downtown hotel dining</span></li>
+        <li><a href="/locanda-verde-menu/" class="text-gold-dark font-semibold hover:underline">Locanda Verde at The Greenwich Hotel</a> <span class="text-ink-soft">— rustic Italian in Tribeca</span></li>
+      </ul>
+    </div>
+
+    <p class="mt-8 text-sm text-ink-soft">
+      <a href="/" class="text-gold-dark font-semibold hover:underline">← Back to all guides</a>
+    </p>
+  </article>
+</BaseLayout>

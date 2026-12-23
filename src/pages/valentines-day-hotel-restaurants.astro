@@ -1,0 +1,331 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "../styles/global.css";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Best Hotel Restaurants for Valentine's Day 2027",
+  description:
+    "Our picks for Valentine's Day 2027 at famous hotel restaurants, with confirmed prix fixe prices, past-year prices labelled by year, and when to book.",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, url: "https://hotelmenuguide.org/the-mark-menu/", name: "The Mark Restaurant by Jean-Georges, New York" },
+    { "@type": "ListItem", position: 2, url: "https://hotelmenuguide.org/cafe-carlyle-menu/", name: "Café Carlyle at The Carlyle, New York" },
+    { "@type": "ListItem", position: 3, url: "https://hotelmenuguide.org/king-cole-bar-menu/", name: "King Cole Bar at The St. Regis, New York" },
+    { "@type": "ListItem", position: 4, url: "https://hotelmenuguide.org/polo-lounge-menu/", name: "The Polo Lounge at The Beverly Hills Hotel" },
+    { "@type": "ListItem", position: 5, url: "https://hotelmenuguide.org/cut-menu/", name: "CUT by Wolfgang Puck at Beverly Wilshire" },
+    { "@type": "ListItem", position: 6, url: "https://hotelmenuguide.org/chateau-marmont-menu/", name: "Chateau Marmont, West Hollywood" },
+    { "@type": "ListItem", position: 7, url: "https://hotelmenuguide.org/sierra-mar-menu/", name: "Sierra Mar at Post Ranch Inn, Big Sur" },
+    { "@type": "ListItem", position: 8, url: "https://hotelmenuguide.org/addison-menu/", name: "Addison at Fairmont Grand Del Mar, San Diego" },
+    { "@type": "ListItem", position: 9, url: "https://hotelmenuguide.org/joel-robuchon-menu/", name: "Joël Robuchon at MGM Grand, Las Vegas" },
+    { "@type": "ListItem", position: 10, url: "https://hotelmenuguide.org/guy-savoy-menu/", name: "Restaurant Guy Savoy at Caesars Palace, Las Vegas" },
+    { "@type": "ListItem", position: 11, url: "https://hotelmenuguide.org/sw-steakhouse-menu/", name: "SW Steakhouse at Wynn Las Vegas" },
+    { "@type": "ListItem", position: 12, url: "https://hotelmenuguide.org/shanghai-terrace-menu/", name: "Shanghai Terrace at The Peninsula Chicago" },
+    { "@type": "ListItem", position: 13, url: "https://hotelmenuguide.org/los-fuegos-menu/", name: "Los Fuegos by Francis Mallmann at Faena Miami Beach" },
+    { "@type": "ListItem", position: 14, url: "https://hotelmenuguide.org/jaya-menu/", name: "Jaya at The Setai, Miami Beach" },
+    { "@type": "ListItem", position: 15, url: "https://hotelmenuguide.org/fearings-menu/", name: "Fearing's at The Ritz-Carlton, Dallas" },
+    { "@type": "ListItem", position: 16, url: "https://hotelmenuguide.org/french-room-menu/", name: "The French Room at The Adolphus, Dallas" },
+    { "@type": "ListItem", position: 17, url: "https://hotelmenuguide.org/drusie-and-darr-menu/", name: "Drusie & Darr at The Hermitage Hotel, Nashville" },
+    { "@type": "ListItem", position: 18, url: "https://hotelmenuguide.org/circa-1886-menu/", name: "Circa 1886 at Wentworth Mansion, Charleston" },
+  ],
+};
+---
+
+<BaseLayout
+  title="Best Hotel Restaurants for Valentine's Day 2027 — Prix Fixe Prices & When to Book | Hotel Menu Guide"
+  description="Best hotel restaurants for Valentine's Day 2027 (Sunday 14 February): confirmed prix fixe prices, what past years cost, when reservations open, and Saturday-night picks in NYC, Las Vegas, Miami, Chicago and more."
+  path="/valentines-day-hotel-restaurants/"
+  jsonLd={jsonLd}
+  ogImage="/images/valentines-hotel-dining.webp"
+>
+  <article class="max-w-4xl mx-auto px-4 sm:px-6">
+    <img
+      src="/images/valentines-hotel-dining.webp"
+      alt="Illustration of a romantic coastal hotel dining room at dusk"
+      class="w-full h-64 sm:h-96 object-cover rounded-2xl mt-8"
+      fetchpriority="high"
+    />
+
+    <p class="mt-8 text-xs font-semibold uppercase tracking-widest text-gold-dark">
+      Seasonal Guide · Valentine's Day 2027
+    </p>
+    <h1 class="font-display text-3xl sm:text-5xl font-bold mt-2 leading-tight">
+      Best Hotel Restaurants for Valentine's Day 2027
+    </h1>
+    <p class="mt-3 text-sm text-ink-soft">By <span class="font-semibold text-ink">Firoz Khan</span> <span class="text-gold-dark">&middot;</span> FK Digital Media</p>
+    <p class="mt-4 text-lg text-ink-soft leading-relaxed">
+      Valentine's Day 2027 falls on <strong>Sunday 14 February</strong> — and, for the first time
+      ever, the Super Bowl (LXI, at SoFi Stadium, kickoff 6:30pm ET) is the same day. That makes
+      <strong>Saturday 13 February</strong> the big romantic-dinner night, with Sunday seatings
+      likely to skew earlier. Most hotel restaurants won't publish their 2027 Valentine's menus
+      until late January — that was the pattern in 2026 — so this page, compiled in
+      <strong>December 2026</strong>, tracks what's already confirmed for 2027 alongside what past
+      years cost, every price labelled with its year. We'll update it as the 2027 menus land.
+    </p>
+
+    <!-- Confirmed for 2027 -->
+    <div class="mt-8 rounded-2xl border border-line bg-white p-6 sm:p-8">
+      <h2 class="!mt-0 font-display text-xl font-bold">Already confirmed for Valentine's 2027</h2>
+      <ul class="mt-4 grid gap-4 text-sm leading-relaxed text-ink-soft">
+        <li>
+          <strong class="text-ink">Circa 1886, Charleston</strong> — a six-course Valentine's dinner
+          on <strong>13 &amp; 14 February 2027</strong> in the Wentworth Mansion's historic carriage
+          house, listed on OpenTable at <strong>$215 per person</strong> with optional wine pairings.
+          So far it's the only famous hotel dining room with a priced 2027 Valentine's menu already
+          published. <a href="/circa-1886-menu/" class="text-gold-dark font-semibold hover:underline">Read our Circa 1886 guide →</a>
+        </li>
+        <li>
+          <strong class="text-ink">Café Carlyle, New York</strong> — February 2027 cabaret residencies
+          are already on sale: Isaac Mizrahi's annual Valentine's-season run plays
+          <strong>2–13 February 2027</strong> (tickets reported from $164 per person at the bar, with a
+          $105 two-course menu for table seating), while on <strong>14 February itself</strong>
+          Charley Crockett opens a six-show residency — no Valentine's menu has been published for
+          that night. <a href="/cafe-carlyle-menu/" class="text-gold-dark font-semibold hover:underline">Read our Café Carlyle guide →</a>
+        </li>
+      </ul>
+      <p class="mt-4 text-sm text-ink-soft leading-relaxed">
+        Everywhere else below, the 2027 menu simply isn't out yet — so we show you the most recent
+        past-year price, clearly labelled, as your budgeting guide.
+      </p>
+    </div>
+
+    <div class="prose-guide">
+      <h2>When to book</h2>
+      <p>
+        Shortlist now, book in January. On Resy, each restaurant sets its own reservation window —
+        <strong>30 days is the standard</strong>, with real windows ranging from about a week to two
+        months — which means 14 February tables at typical venues open around
+        <strong>15 January 2027</strong> (a 14-day window would mean around 31 January). Rolling
+        windows release one new date per day at a fixed time, often 9–10am local, and the hard
+        tables can go within minutes. Hotel restaurants booking through OpenTable, SevenRooms or
+        Tock experiences can list earlier — Circa 1886 already has, and Café Carlyle's February
+        tickets are on sale now.
+      </p>
+      <ul>
+        <li><strong>Set alerts:</strong> Resy Notify and OpenTable alerts are worth switching on for your first-choice rooms before the January release dates.</li>
+        <li><strong>Target Saturday for Sunday-closed rooms:</strong> Joël Robuchon and Restaurant Guy Savoy in Las Vegas and Addison in San Diego normally open Tuesday–Saturday only, so unless they announce a special Sunday opening, Saturday 13 February is your night — which suits the Super Bowl clash anyway.</li>
+        <li><strong>Prime time goes first:</strong> Wynn's own FAQ warns SW Steakhouse is often fully booked weeks in advance, with 7–9pm seatings the first to fill — a fair warning for every room on this page.</li>
+      </ul>
+
+      <h2>New York</h2>
+
+      <h3><a href="/the-mark-menu/" class="text-gold-dark font-semibold hover:underline">The Mark Restaurant by Jean-Georges</a></h3>
+      <p>
+        The Upper East Side's polished clubhouse has a genuine Valentine's prix fixe tradition: in
+        <strong>2025</strong> its Valentine's dinner was <strong>$228</strong> for a choice of
+        appetizer, entrée and dessert with amuse bouche and petit fours, and in <strong>2026</strong>
+        it ran a three-course "L'Amour at The Mark" menu (no price was published). The 2027 menu
+        isn't out yet. The Mark books direct rather than through OpenTable, so watch the restaurant's
+        own site in January.
+      </p>
+
+      <h3><a href="/cafe-carlyle-menu/" class="text-gold-dark font-semibold hover:underline">Café Carlyle</a></h3>
+      <p>
+        Dinner and a show in New York's legendary cabaret room — a ticketed format rather than a
+        prix fixe. For <strong>2027</strong>, Isaac Mizrahi plays 2–13 February (tickets reported
+        from $164 per person at the bar, $105 two-course menu for tables) and Charley Crockett takes
+        the stage on 14 February itself, with no Valentine's menu published for that night. For
+        context, in <strong>2026</strong> Mizrahi's Valentine's-season tickets started at $140 per
+        person at the bar with a $95 two-course minimum for table seating. Tickets are sold through
+        Tock and the February 2027 shows are already on sale — this is one to book now, not in January.
+      </p>
+
+      <h3><a href="/king-cole-bar-menu/" class="text-gold-dark font-semibold hover:underline">King Cole Bar, The St. Regis</a></h3>
+      <p>
+        Our drinks pick rather than a dinner pick: no Valentine's prix fixe or special menu surfaced
+        here in 2025 or 2026, and The St. Regis's own February 2026 Valentine's itinerary positioned
+        the bar — birthplace of the Bloody Mary, under the Maxfield Parrish mural — as the
+        signature-cocktail stop alongside dinner elsewhere. It's effectively walk-in, so arrive
+        early, especially on the Saturday night.
+      </p>
+
+      <h2>Beverly Hills &amp; Los Angeles</h2>
+
+      <h3><a href="/polo-lounge-menu/" class="text-gold-dark font-semibold hover:underline">The Polo Lounge, The Beverly Hills Hotel</a></h3>
+      <p>
+        A known Valentine's venue: in <strong>2026</strong> the Polo Lounge served a four-course
+        Valentine's dinner across 13–15 February, though the price wasn't published. Nothing for
+        2027 has been announced yet. Book through SevenRooms and expect the January announcement to
+        move fast — this is the Pink Palace's most romantic room.
+      </p>
+
+      <h3><a href="/cut-menu/" class="text-gold-dark font-semibold hover:underline">CUT by Wolfgang Puck, Beverly Wilshire</a></h3>
+      <p>
+        The strongest documented Beverly Hills offer: in <strong>2026</strong>, CUT served a
+        four-course Valentine's menu on 13 and 14 February at <strong>$345 per person</strong> with
+        a live string band, while the CUT Lounge "Lover's Lounge" ran $445 per person (private
+        booth $495). The 2027 edition hadn't been published as of December 2026 — recheck in January,
+        and budget at or above the 2026 figures.
+      </p>
+
+      <h3><a href="/chateau-marmont-menu/" class="text-gold-dark font-semibold hover:underline">Chateau Marmont</a></h3>
+      <p>
+        Book this one for the setting — the ivy terrace and candlelit dining room are the romance —
+        rather than a special menu: we found no reliable evidence of a Valentine's prix fixe here in
+        2025 or 2026, and nothing published for 2027. Reservations run through Resy, so the standard
+        January window applies.
+      </p>
+
+      <h2>Big Sur &amp; San Diego</h2>
+
+      <h3><a href="/sierra-mar-menu/" class="text-gold-dark font-semibold hover:underline">Sierra Mar, Post Ranch Inn</a></h3>
+      <p>
+        The cliff-top dining room above the Pacific is a romance destination year-round, and the inn
+        is upfront that it does <strong>not</strong> offer a Valentine's-specific package — instead
+        there's a year-round "Romance at The Ranch" stay (two-plus nights, a Sierra Mar tasting-menu
+        dinner for two, Champagne and breakfast; no package price shown). As of December 2026 the
+        regular dinner is listed at $185 per person, public reservations are limited each day, and
+        advance booking is required — for Valentine's weekend, the earlier the better.
+      </p>
+
+      <h3><a href="/addison-menu/" class="text-gold-dark font-semibold hover:underline">Addison, Fairmont Grand Del Mar</a></h3>
+      <p>
+        San Diego's splurge tasting menu — and a <strong>Saturday 13 February</strong> pick, because
+        Addison opens Tuesday–Saturday and is closed Sundays. We found no Valentine's-specific menu
+        for 2025 or 2026; the draw is the regular ten-course tasting, listed at $398 per person as
+        of December 2026. Reservations through OpenTable are required, and Saturday Valentine's
+        tables here will not wait around.
+      </p>
+
+      <h2>Las Vegas</h2>
+
+      <h3><a href="/joel-robuchon-menu/" class="text-gold-dark font-semibold hover:underline">Joël Robuchon, MGM Grand</a></h3>
+      <p>
+        One of the most romantic rooms in America — it placed No. 35 on Yelp's Top 100 Most Romantic
+        US Restaurants as reported in January 2026 — but plan for <strong>Saturday 13 February</strong>:
+        it opens Tuesday–Saturday and is closed Sundays. There's no Valentine's-specific menu
+        tradition here (none surfaced for 2025 or 2026); historically the restaurant serves its
+        regular seasonal tasting menus on Valentine's, which is hardly a hardship.
+      </p>
+
+      <h3><a href="/guy-savoy-menu/" class="text-gold-dark font-semibold hover:underline">Restaurant Guy Savoy, Caesars Palace</a></h3>
+      <p>
+        Also Tuesday–Saturday only, so this is a <strong>Saturday 13 February</strong> pick. Guy
+        Savoy does have a Valentine's feature-menu history: in <strong>2025</strong> it was
+        <strong>$475 per person</strong> (oyster and caviar, binchotan octopus, the famous
+        artichoke–black truffle soup, A5 Wagyu with lobster, a rose dessert). No 2026 price surfaced
+        and nothing is published for 2027 yet — budget at the top end of this page.
+      </p>
+
+      <h3><a href="/sw-steakhouse-menu/" class="text-gold-dark font-semibold hover:underline">SW Steakhouse, Wynn Las Vegas</a></h3>
+      <p>
+        The Las Vegas pick that actually opens on the Sunday (Sunday–Thursday from 5:30pm), with the
+        Lake of Dreams show outside the windows. Wynn published an official Valentine's menu in
+        <strong>2026</strong> — spicy lobster tortellacci, a chili-rubbed New York strip surf &amp;
+        turf, lobster mac &amp; cheese, a "Heart of The Strip" dessert — but the price wasn't
+        published. No 2027 dinner menu is out yet, and Wynn warns the room is often fully booked
+        weeks ahead, so don't leave this one late.
+      </p>
+
+      <h2>Chicago</h2>
+
+      <h3><a href="/shanghai-terrace-menu/" class="text-gold-dark font-semibold hover:underline">Shanghai Terrace, The Peninsula Chicago</a></h3>
+      <p>
+        The best-documented Valentine's offer of <strong>2026</strong>: a five-course set menu on
+        13 and 14 February at <strong>$160 per person</strong> plus tax and gratuity (wine pairing
+        +$88), running from a dim sum trio and crab corn chowder to XO lobster or Szechwan beef —
+        with a Lobby version including the Peninsula's Chocolate Bar dessert at $225 per person. The
+        restaurant normally opens for Sunday dinner, so both 13 and 14 February 2027 are in play;
+        note it closes 4–10 January 2027 for a staff break, and the 2027 menu hadn't been published
+        as of December 2026.
+      </p>
+
+      <h2>Miami</h2>
+
+      <h3><a href="/los-fuegos-menu/" class="text-gold-dark font-semibold hover:underline">Los Fuegos by Francis Mallmann, Faena Miami Beach</a></h3>
+      <p>
+        Open-fire cooking and a clear Valentine's track record: in <strong>2026</strong> the prix
+        fixe was <strong>$195 per person</strong> (select indoor seating $254), across two seatings
+        with a two-hour window; in 2025 it ran a three-course menu with no price published. Nothing
+        is out for 2027 yet. Booking runs through SevenRooms.
+      </p>
+
+      <h3><a href="/jaya-menu/" class="text-gold-dark font-semibold hover:underline">Jaya at The Setai</a> — with a caution</h3>
+      <p>
+        A beautiful room, but don't count on a Jaya Valentine's dinner until January confirms it: we
+        found no Jaya Valentine's dinner menu for 2025 or 2026 (its last clear offers were $145 per
+        person in 2023 and 2024), and for Valentine's <strong>2026</strong> The Setai's prix-fixe
+        push was its other restaurant, Japón, at $175++ for four courses, while Jaya's offer
+        appeared to be brunch. Jaya serves dinner daily, so a regular table is still a fine
+        Valentine's plan — just check which restaurant the hotel is featuring before you book.
+      </p>
+
+      <h2>Dallas</h2>
+
+      <h3><a href="/fearings-menu/" class="text-gold-dark font-semibold hover:underline">Fearing's, The Ritz-Carlton Dallas</a></h3>
+      <p>
+        A recurring, sensibly priced prix fixe: in <strong>2026</strong> it was three courses for
+        <strong>$145 per person</strong> (optional $80 wine pairing, Prime Beef Wellington the
+        centrepiece), and in 2025 four courses at $149 per person across 13–15 February. Nothing is
+        published for 2027 yet, but the pattern suggests a similar menu at a similar price — one of
+        the better-value hotel Valentine's dinners in the country.
+      </p>
+
+      <h3><a href="/french-room-menu/" class="text-gold-dark font-semibold hover:underline">The French Room, The Adolphus</a></h3>
+      <p>
+        The romantic twist here: the landmark dining room normally serves dinner only on special
+        occasions such as Valentine's Day (the rest of the year, dinner is in The French Room Bar).
+        In <strong>2026</strong> that meant a five-course dinner at <strong>$165 per person</strong>
+        on 13–14 February, plus a Valentine's Tea at $80 per person running 9–16 February. The 2027
+        edition isn't published yet, and whether the special dining-room dinner runs on the Sunday
+        itself is unconfirmed — Saturday 13 February is the safer bet.
+      </p>
+
+      <h2>Nashville</h2>
+
+      <h3><a href="/drusie-and-darr-menu/" class="text-gold-dark font-semibold hover:underline">Drusie &amp; Darr, The Hermitage Hotel</a></h3>
+      <p>
+        Jean-Georges' Nashville dining room marked Valentine's <strong>2026</strong> with a
+        five-course tasting menu across the weekend — the price wasn't published — and the hotel
+        also ran a Valentine's Afternoon Tea. Nothing is out for 2027 yet. Given the format, expect
+        a tasting-menu announcement in January and book the moment it lands.
+      </p>
+
+      <h2>Charleston</h2>
+
+      <h3><a href="/circa-1886-menu/" class="text-gold-dark font-semibold hover:underline">Circa 1886, Wentworth Mansion</a></h3>
+      <p>
+        The one confirmed, priced <strong>2027</strong> offer on this page: a six-course Valentine's
+        dinner on <strong>13 and 14 February 2027</strong> in the mansion's historic carriage house,
+        listed on OpenTable at <strong>$215 per person</strong> with optional wine pairings. If you
+        want Valentine's 2027 locked in before Christmas, this is currently the table to book.
+      </p>
+    </div>
+
+    <!-- Honest exclusions -->
+    <div class="mt-10 rounded-2xl bg-parchment border border-line p-6 sm:p-8">
+      <h2 class="font-display text-xl sm:text-2xl font-bold">Two famous rooms we can't recommend for 2027</h2>
+      <div class="mt-4 grid gap-4 text-sm leading-relaxed text-ink-soft">
+        <p>
+          <strong class="text-ink">The Palm Court at The Plaza, New York</strong> would top most
+          Valentine's lists — but The Plaza closes on <strong>20 January 2027</strong> for extensive
+          façade restoration, a closure reported to last at least four years, and the Palm Court
+          closes with it. The last-chance ritual is the Holiday Afternoon Tea ($165 per person,
+          running 11 November 2026 to 12 January 2027).
+          <a href="/plaza-palm-court-menu/" class="text-gold-dark font-semibold hover:underline">Read our Palm Court guide →</a>
+        </p>
+        <p>
+          <strong class="text-ink">Peninsula Grill, Charleston</strong> — home of the Ultimate
+          Coconut Cake, which debuted on Valentine's Day 1997 — has been closed since
+          31 August 2026 for the Planters Inn renovation. The hotel work is scheduled to finish in
+          January 2027, but no reopening date had been announced as of December 2026, so it isn't a
+          bookable Valentine's pick until that changes.
+          <a href="/peninsula-grill-menu/" class="text-gold-dark font-semibold hover:underline">Read our Peninsula Grill guide →</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-10 rounded-xl border border-gold/40 bg-gold/10 p-5 sm:p-6 text-sm text-ink-soft leading-relaxed">
+      <p class="font-semibold text-ink mb-1">About these prices — and what happens next</p>
+      <p>
+        This page was compiled in <strong>December 2026</strong>. Only Circa 1886 and Café Carlyle
+        had published Valentine's 2027 offers at that point; every other price above is a
+        <strong>past-year figure, labelled with its year</strong>, shown so you can budget — expect
+        2027 menus to land in late January and prices to move. We'll update this page as those menus
+        publish. Always verify the current menu and price with the restaurant before booking. For
+        the full menu guides behind every pick here, browse
+        <a href="/states/" class="text-gold-dark font-semibold hover:underline">our guides by state</a>.
+      </p>
+    </div>
+  </article>
+</BaseLayout>
